@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Signal Zero",
+  "short_name": "Signal Zero",
+  "lang": "en",
+  "start_url": "./?lang=en",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#081320",
+  "theme_color": "#0b1423",
+  "icons": [
+    {
+      "src": "assets/a014ac19-d34d-4bfa-9771-96edcc0641cc.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
