@@ -8,12 +8,15 @@ export function tacticalStep(s,e,h,dt,{hurtHero,rules,event,effect}){
  const d=e.def;if(!d.signature&&!d.approach)return false;const form=d.signature||(d.behavior==='ranged'?'fan':d.behavior==='charger'?'dash':'ring'),approach=d.approach||'close',dx=h.x-e.x,dy=h.y-e.y,range=d.range,radius=d.radius||55,active=d.active||.45,rest=d.cooldown*rules.rest;
  if(e.phase!=='attack')e.z+=(Math.max(-100*dt,Math.min(100*dt,(d.hover||0)-e.z)));
  if(e.phase==='tell'){
-  if(e.age<d.tell*rules.tell)return true;e.phase='attack';e.age=0;e.contact=false;event(s,'enemy-attack',{enemy:e.id,signature:form});
-  if(form==='fan'||form==='lanes')for(const lane of form==='fan'?[-.22,0,.22]:[0]){const angle=Math.atan2(e.aimY-e.y,e.aimX-e.x)+lane,v=d.projectileSpeed||210;s.shots.push({x:e.x,y:e.y,z:form==='lanes'?5:30,vx:Math.cos(angle)*v,vy:Math.sin(angle)*v,damage:d.damage,owner:e.id,age:0})}
-  if(form==='drop'||form==='bomb'){s.hazards||=[];s.hazards.push({kind:form,x:form==='bomb'?e.x:e.aimX,y:form==='bomb'?e.y:e.aimY,z:form==='bomb'?30:180,vz:form==='bomb'?rule(s.config,'bomb.lift'):0,vx:form==='bomb'?e.face*rule(s.config,'bomb.speed'):0,age:0,fuse:form==='bomb'?rule(s.config,'bomb.fuse'):1.1,radius:form==='bomb'?rule(s.config,'bomb.radius'):radius,damage:form==='bomb'?rule(s.config,'bomb.damage'):d.damage,owner:e.id,deflected:false})}
+  if(e.age<d.tell*rules.tell)return true;e.phase='attack';e.age=0;e.contact=false;e.released=false;event(s,'enemy-attack',{enemy:e.id,signature:form});
   return true;
  }
  if(e.phase==='attack'){
+  if(e.age>=.12&&!e.released){e.released=true;
+  if(form==='fan'||form==='lanes')for(const lane of form==='fan'?[-.22,0,.22]:[0]){const angle=Math.atan2(e.aimY-e.y,e.aimX-e.x)+lane,v=d.projectileSpeed||210;s.shots.push({x:e.x,y:e.y,z:form==='lanes'?5:30,vx:Math.cos(angle)*v,vy:Math.sin(angle)*v,damage:d.damage,owner:e.id,age:0})}
+  if(form==='drop'||form==='bomb'){s.hazards||=[];s.hazards.push({kind:form,x:form==='bomb'?e.x:e.aimX,y:form==='bomb'?e.y:e.aimY,z:form==='bomb'?30:180,vz:form==='bomb'?rule(s.config,'bomb.lift'):0,vx:form==='bomb'?e.face*rule(s.config,'bomb.speed'):0,age:0,fuse:form==='bomb'?rule(s.config,'bomb.fuse'):1.1,radius:form==='bomb'?rule(s.config,'bomb.radius'):radius,damage:form==='bomb'?rule(s.config,'bomb.damage'):d.damage,owner:e.id,deflected:false})}
+  }
+
   if(form==='dash'){const speed=(d.projectileSpeed||300)*rules.speed*(approach==='roll'?1+Math.min(.6,e.age*1.5):1);e.x=clamp(e.x+e.face*speed*dt,s.camera+30,s.camera+930);e.stride+=speed*dt;}
   if(form==='leap'){const duration=active,t=clamp(e.age/duration,0,1);e.x=e.startX+(e.aimX-e.startX)*t;e.y=e.startY+(e.aimY-e.startY)*t;e.z=Math.sin(t*Math.PI)*90;}
   const hitTime=form==='leap'?active*.8:.12;if(!e.contact&&e.age>=hitTime&&['dash','ring','leap'].includes(form)){for(const hero of s.party||[h])if(hero.lives>0&&hero.z<(form==='ring'?30:45)&&Math.hypot(hero.x-e.x,(hero.y-e.y)*1.8)<(form==='ring'||form==='leap'?radius:42))hurtHero(s,d.damage,form,e.face,hero);e.contact=true;effect(s,'heavy',e.x,e.y-10);}

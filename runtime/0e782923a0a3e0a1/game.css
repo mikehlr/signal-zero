@@ -103,3 +103,31 @@
  body.handheld .stock{min-height:0;max-height:49dvh;touch-action:pan-y}
  body.handheld #menu-help{bottom:5px;font-size:9px}
 }
+/* One graphic language across title, selection, shop, collection and settings.
+   No viewport/canvas/touch-deck geometry overrides belong in this theme. */
+:root{--ui-metal:#315062;--ui-edge:#82d8df;--ui-gold:#edc383;--ui-ink:#07121d}
+#screen:not([data-page=play]):not([data-page=title]){background:radial-gradient(ellipse at 50% 5%,#24465e66,transparent 65%),linear-gradient(135deg,#06111be8,#102536dd)}
+#screen>h2{color:var(--ui-gold);font-style:italic;letter-spacing:.08em;text-shadow:0 3px #0b1522,0 0 25px #7ce4e83b;border-bottom:2px solid #7bc9d844;padding:0 24px 8px}
+.arcade-button{position:relative;isolation:isolate;border-radius:4px;border-color:#6695a5 #274657 #111f2a #83b7c6;background:linear-gradient(165deg,#34596e 0%,#18384c 48%,#102536 49%,#0b1d2c 100%);box-shadow:inset 0 1px #d7f7ff55,inset 0 -3px #030c18,0 5px #030a12,0 12px 26px #0007;text-shadow:0 2px #0009;transition:filter .12s,box-shadow .12s}
+.arcade-button::before{content:'';position:absolute;inset:4px;z-index:-1;border:1px solid #7bbdce20;pointer-events:none}
+.arcade-button:hover,.arcade-button.focused,.arcade-button:focus-visible{background:linear-gradient(165deg,#507f93,#244c63 48%,#16384e 49%,#102a3f);border-color:var(--ui-gold);outline:3px solid #edc38380;outline-offset:3px;filter:brightness(1.12);box-shadow:inset 0 0 15px #70dfdc20,0 5px #030a12,0 0 24px #67e7e52b}
+.arcade-button:active{filter:brightness(1.3)}.arcade-button:disabled{filter:saturate(.25);opacity:.52}
+.title-logo h1{font-style:italic;letter-spacing:.05em;color:#f1dfbb;text-shadow:1px 1px #b9ced1,0 4px #1c3e53,0 7px #030d1b,0 0 40px #73e6ed35}
+.title-logo .eyebrow{color:var(--ui-edge);letter-spacing:.3em}.title-tag{color:#c8d9dc}
+.title-commands .game-icon{filter:drop-shadow(0 2px 2px #0009);color:var(--ui-gold)}.command-arrow{color:#83dee3}
+.settings-panel,.control-guide article,.collection article,.save-slot{background:linear-gradient(150deg,#18374ae8,#0b1a29ed);border:1px solid #55899f;border-top:3px solid #81b8c6;border-radius:3px;box-shadow:inset 0 0 30px #020a1466,0 9px 24px #0005}
+.setting-row{border-bottom:1px solid #76b4c02b;padding:12px 8px}.setting-name{color:#e5e9de;font-weight:800}.setting-value{font:900 20px 'Trebuchet MS',sans-serif;color:var(--ui-gold);font-variant-numeric:tabular-nums}
+.settings-tabs .active{border-color:var(--ui-gold);color:#ffe0a2;background:linear-gradient(#755c36,#352f29)}
+.setting-row input[type=range]{appearance:none;-webkit-appearance:none;height:12px;background:repeating-linear-gradient(90deg,#5ca1ae 0 8px,#0c2030 8px 11px);border:2px solid #050f1a;border-radius:0;accent-color:#f0c481}
+.setting-row input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:28px;border:2px solid #fff0c2;background:linear-gradient(90deg,#9f804e,#ffe4a1,#9f804e);border-radius:3px;box-shadow:0 3px 6px #000}
+.setting-row input[type=range]::-moz-range-thumb{width:20px;height:26px;border:2px solid #fff0c2;background:#edc383;border-radius:3px}
+.setting-row input[type=checkbox]{appearance:none;-webkit-appearance:none;width:46px;height:28px;border:2px solid #567b8b;border-radius:3px;background:linear-gradient(90deg,#738893 40%,#0d1c28 41%);vertical-align:middle}
+.setting-row input[type=checkbox]:checked{border-color:#a3f3de;background:linear-gradient(90deg,#123d42 59%,#b0f7d5 60%);box-shadow:0 0 12px #6ee1c822}
+.stock .arcade-button{border-top:3px solid #a9dce3}.stock .item-image,.collection .item-image{filter:drop-shadow(0 7px 7px #0007)}
+.notification{animation:notice-in .28s ease-out both;border-radius:3px;border-left:5px solid var(--ui-edge);background:linear-gradient(110deg,#0b2238f5,#1b3545f5);font-weight:800}
+.notification.hint{border-color:#81cfd3;color:#e8f7f3;font-size:clamp(12px,1.6vw,19px);line-height:1.35}.notification.clear{color:#ffdf94;text-shadow:0 3px #3b291e,0 0 18px #ffb75066}
+.cutscene{border-radius:3px;border-color:#78b8c6;box-shadow:0 0 0 3px #07111b,0 16px 60px #000a;background:linear-gradient(135deg,#0a1e2df5,#213747f5)}
+.cutscene p{font-family:'Trebuchet MS','Segoe UI',sans-serif;line-height:1.5;color:#f3edd8;text-shadow:0 2px #07111b}.dialog-speaker{color:var(--ui-gold);letter-spacing:.08em}.cutscene .next{color:#94cdd2}
+@keyframes notice-in{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.notification,.arcade-button,.hero-choice.chosen{animation:none;transition:none}}
+body.reduced-motion .notification{animation:none}

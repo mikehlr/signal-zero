@@ -5,6 +5,7 @@ export function validateSource(o,level,assets={}){
  const errors=[],num=(v,a,b)=>Number.isFinite(v)&&v>=a&&v<=b;
  if(!SOURCE_KINDS.includes(o.kind)||!num(o.x,0,level.length)||!num(o.y,level.scene?.floor??300,510)||!num(o.width,80,500))errors.push('Invalid architectural entrance source');
  if(o.asset&&(!assets[o.asset]||assets[o.asset].state!=='confirmed'))errors.push('Entrance requires confirmed source artwork');
+ if(o.backing&&(!assets[o.backing.asset]||assets[o.backing.asset].state!=='confirmed'||!num(o.backing.width,200,1600)||!num(o.backing.anchor,.1,1)||![o.backing.columns,o.backing.rows].every(v=>Number.isInteger(v)&&v>=1&&v<=16)||!Number.isInteger(o.backing.frame)||o.backing.frame<0||o.backing.frame>=o.backing.columns*o.backing.rows))errors.push('Invalid architectural backing');
  if(o.path&&(!Array.isArray(o.path)||o.path.length<1||o.path.length>8||o.path.some(p=>!num(p.x,0,level.length)||!num(p.y,level.scene?.floor??300,510))))errors.push('Invalid entrance travel path');
  for(const k of ['exitX','exitY','beamY','cueSeconds','anchor'])if(o[k]!==undefined&&!num(o[k],k==='anchor'?.1:0,k==='exitX'?level.length:k==='cueSeconds'?5:k==='anchor'?1:600))errors.push('Invalid entrance coordinate '+k);
  if(o.aperture&&(['left','right','top','bottom'].some(k=>!num(o.aperture[k],0,1))||o.aperture.left>=o.aperture.right||o.aperture.top>=o.aperture.bottom))errors.push('Invalid entrance aperture');
@@ -68,6 +69,7 @@ export function clipSource(ctx,e,camera,cache){
 export function drawSources(ctx,r,cache){
  const level=r.config.campaign.levels[r.level];
  for(const enc of level.encounters){const o=enc.entry;if(!o)continue;const active=r.encounter===enc.id?r.battle:null,x=o.x-r.camera;
+  const backing=o.backing,wall=cache.get(backing?.url);if(wall){const cols=backing.columns||1,rows=backing.rows||1,f=backing.frame||0,sw=wall.naturalWidth/cols,sh=wall.naturalHeight/rows,w=backing.width||760,h=w*sh/sw;ctx.drawImage(wall,f%cols*sw,Math.floor(f/cols)*sh,sw,sh,x-w/2,o.y-h*(backing.anchor??.96),w,h);}
   const im=cache.get(o.url);if(im){const z=sourceRect(o,im);if(x<-z.w||x>960+z.w)continue;const open=active?.sourceOpen||0,frames=o.frames||[0],f=frames.at(-1);ctx.fillStyle='#060d17';ctx.fillRect(z.mouth.x-r.camera,z.mouth.y,z.mouth.w,z.mouth.h);ctx.drawImage(im,f%z.columns*z.sw,Math.floor(f/z.columns)*z.sh,z.sw,z.sh,z.x-r.camera,z.y,z.w,z.h);
    if(['door','lift','vehicle'].includes(o.kind)&&open<1){const a=o.aperture,first=frames[0],left=z.mouth.x-r.camera,half=z.mouth.w/2,sourceX=first%z.columns*z.sw+a.left*z.sw,sourceY=Math.floor(first/z.columns)*z.sh+a.top*z.sh,sourceW=(a.right-a.left)*z.sw/2,sourceH=(a.bottom-a.top)*z.sh;ctx.save();ctx.beginPath();ctx.rect(left,z.mouth.y,z.mouth.w,z.mouth.h);ctx.clip();ctx.drawImage(im,sourceX,sourceY,sourceW,sourceH,left-half*open,z.mouth.y,half,z.mouth.h);ctx.drawImage(im,sourceX+sourceW,sourceY,sourceW,sourceH,left+half+half*open,z.mouth.y,half,z.mouth.h);ctx.restore();}}
 

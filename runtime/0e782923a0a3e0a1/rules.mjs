@@ -18,7 +18,7 @@ const definitions={
  loot:[['coin',10,1,100],['enemyCoin',8,0,100],['clearCoin',15,0,100],['heal',15,1,100],['energy',25,1,100],['blastDamage',45,10,120],['blastRadius',145,50,300],['blastPlayerDamage',15,0,50],['debrisCount',9,3,24],['blink',true]],
  collection:[['pageSize',6,3,12],['cardEnergy',20,0,100],['setScore',500,0,5000],['setEnergy',100,0,100],['persistentWallet',false],['pulseCount',3,2,8],['pulseHeal',20,0,80],['pulseEnergy',35,0,100],['pulseCoins',2,0,30],['noticeSeconds',3.2,1.5,6]],
  challenge:[['warning',.9,.4,2],['easyDuration',46,20,120],['normalDuration',54,20,120],['hardDuration',62,20,120],['easyDamage',.75,.2,2],['normalDamage',1,.2,2],['hardDamage',1.15,.2,3],['easyTarget',.8,.4,2],['normalTarget',1,.4,2],['hardTarget',1.2,.4,2],['windExposure',1.4,.5,3],['reward',15,0,100]],
- world:[['cameraEase',0,0,900],['encounterLead',270,0,350],['dayCycle',false],['nightBrightness',.18,.08,.5],['lampRadius',170,50,300],['lightningSeconds',13,6,40],['fogOpacity',.13,0,.35],['weatherIntensity',1,0,2],['nearMidParallax',.64,.3,.85],['foregroundParallax',1.12,1,1.4]],
+ world:[['cameraEase',520,0,900],['encounterLead',270,0,350],['dayCycle',false],['nightBrightness',.18,.08,.5],['lampRadius',170,50,300],['lightningSeconds',13,6,40],['fogOpacity',.13,0,.35],['weatherIntensity',1,0,2],['nearMidParallax',.64,.3,.85],['foregroundParallax',1.12,1,1.4]],
  input:[['deadzone',.18,.05,.4],['runThreshold',.9,.65,1],['menuRepeat',220,100,500],['haptics',true]],
  quality:[['walkFrames',8,4,24],['runFrames',8,4,24],['airFrames',8,4,24],['specialFrames',8,4,24],['punchFrames',4,3,24],['kickFrames',4,3,24],['reactionFrames',4,2,12],['strictAnimation',false]]
 };

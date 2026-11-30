@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "e25f8361-4758-4b8c-85a0-fad69e5b4546",
   "name": "Σήμα Μηδέν — Signal Zero",
-  "revision": 213,
+  "revision": 257,
   "setting": {
     "genre": "space",
     "description": "Ένας παλιός τροχιακός σταθμός χάνει το σήμα διάσωσης. Το ρομπότ ΡΟ-0 διασχίζει την αποβάθρα, το θερμοκήπιο και τον αντιδραστήρα, αντιμετωπίζει δυσλειτουργικούς φύλακες και αγοράζει ανταλλακτικά από αυτόματα συνεργεία. Βιομηχανικό sci-fi με χιούμορ, πορτοκαλί/τιρκουάζ μέταλλο, χωρίς ανθρώπους, δάση ή κάστρα."
@@ -159,37 +159,54 @@
         11
       ],
       "blockFrame": 13,
-      "actionsAsset": "eb82eb93-c18b-4d28-8302-f43798926e25",
+      "actionsAsset": "7b119856-b74c-419b-a796-41a3808299ba",
       "actionRegistration": {
         "columns": 4,
-        "rows": 4,
-        "groundAnchor": 0.97,
-        "center": 0.5,
+        "rows": 8,
+        "scale": 1.08556,
+        "groundAnchor": 0.93252,
+        "center": 0.48684,
         "punchFrames": [
           0,
           1,
           2,
           3,
-          0
-        ],
-        "kickFrames": [
           4,
           5,
           6,
           7
         ],
-        "airKickFrames": [
+        "kickFrames": [
           8,
           9,
           10,
-          11
-        ],
-        "specialFrames": [
+          11,
           12,
           13,
           14,
           15
-        ]
+        ],
+        "airKickFrames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "specialFrames": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "contactFrame": 3
       },
       "specialType": "burst",
       "specialCost": 60,
@@ -215,42 +232,44 @@
           "url": "assets/bae0693e-8691-4b08-83be-a7c558b684c1.webp"
         },
         "special": {
-          "asset": "6d3b1fba-17b8-4316-ba81-49c6cc83ee9f",
+          "asset": "7b119856-b74c-419b-a796-41a3808299ba",
           "columns": 4,
-          "rows": 4,
+          "rows": 8,
           "frames": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
           ],
-          "groundAnchor": 0.97237,
-          "center": 0.5,
-          "scale": 1.04059,
-          "url": "assets/6d3b1fba-17b8-4316-ba81-49c6cc83ee9f.webp"
+          "groundAnchor": 0.93252,
+          "center": 0.48684,
+          "scale": 1.08556,
+          "contactFrame": 3,
+          "url": "assets/7b119856-b74c-419b-a796-41a3808299ba.webp"
         },
         "airkick": {
-          "asset": "166056ce-74af-4daa-a440-d1172badb78f",
+          "asset": "7b119856-b74c-419b-a796-41a3808299ba",
           "columns": 4,
-          "rows": 4,
+          "rows": 8,
           "frames": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
           ],
-          "groundAnchor": 0.93997,
-          "center": 0.5,
-          "scale": 1.06415,
-          "url": "assets/166056ce-74af-4daa-a440-d1172badb78f.webp"
+          "groundAnchor": 0.93252,
+          "center": 0.48684,
+          "scale": 1.08556,
+          "contactFrame": 3,
+          "url": "assets/7b119856-b74c-419b-a796-41a3808299ba.webp"
         },
         "dodge": {
           "asset": "166056ce-74af-4daa-a440-d1172badb78f",
@@ -623,6 +642,46 @@
           "center": 0.5,
           "scale": 1,
           "url": "assets/43e286e3-61b7-4a18-9e3f-3d8b7c69882c.webp"
+        },
+        "punch": {
+          "asset": "7b119856-b74c-419b-a796-41a3808299ba",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.93252,
+          "center": 0.48684,
+          "scale": 1.08556,
+          "contactFrame": 3,
+          "url": "assets/7b119856-b74c-419b-a796-41a3808299ba.webp"
+        },
+        "kick": {
+          "asset": "7b119856-b74c-419b-a796-41a3808299ba",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.93252,
+          "center": 0.48684,
+          "scale": 1.08556,
+          "contactFrame": 3,
+          "url": "assets/7b119856-b74c-419b-a796-41a3808299ba.webp"
         }
       },
       "rules": {
@@ -663,7 +722,7 @@
       "url": "assets/2814befc-1524-4897-814e-ac30d65813d4.webp",
       "idleUrl": null,
       "heldUrl": null,
-      "actionsUrl": "assets/eb82eb93-c18b-4d28-8302-f43798926e25.webp"
+      "actionsUrl": "assets/7b119856-b74c-419b-a796-41a3808299ba.webp"
     },
     {
       "id": "c31e0b68-264f-4e12-9903-685b22629f36",
@@ -693,36 +752,54 @@
       "attackSource": "selected",
       "attackFrames": [],
       "airAttackFrames": [],
-      "actionsAsset": "98bc3e71-10f7-4726-9b23-cc61cb2ce07d",
+      "actionsAsset": "f91f3335-19d0-482d-899b-e352b7d04a35",
       "actionRegistration": {
         "columns": 4,
-        "rows": 4,
-        "groundAnchor": 0.97,
-        "center": 0.5,
+        "rows": 8,
+        "scale": 1.03676,
+        "groundAnchor": 0.93387,
+        "center": 0.55398,
         "punchFrames": [
           0,
           1,
           2,
-          3
-        ],
-        "kickFrames": [
+          3,
           4,
           5,
           6,
           7
         ],
-        "airKickFrames": [
+        "kickFrames": [
           8,
           9,
           10,
-          11
-        ],
-        "specialFrames": [
+          11,
           12,
           13,
           14,
           15
-        ]
+        ],
+        "airKickFrames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "specialFrames": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "contactFrame": 3
       },
       "specialType": "wave",
       "specialCost": 60,
@@ -748,42 +825,44 @@
           "url": "assets/e7b7984b-1fb5-42fe-b872-854e5979cb01.webp"
         },
         "special": {
-          "asset": "a39bd91f-3f72-44fb-a736-bd4e76547450",
+          "asset": "f91f3335-19d0-482d-899b-e352b7d04a35",
           "columns": 4,
-          "rows": 4,
+          "rows": 8,
           "frames": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
           ],
-          "groundAnchor": 0.90537,
-          "center": 0.5,
-          "scale": 1.11818,
-          "url": "assets/a39bd91f-3f72-44fb-a736-bd4e76547450.webp"
+          "groundAnchor": 0.93387,
+          "center": 0.55398,
+          "scale": 1.03676,
+          "contactFrame": 3,
+          "url": "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp"
         },
         "airkick": {
-          "asset": "ea532972-0335-4377-aba7-c7fd068dc68a",
+          "asset": "f91f3335-19d0-482d-899b-e352b7d04a35",
           "columns": 4,
-          "rows": 4,
+          "rows": 8,
           "frames": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
           ],
-          "groundAnchor": 0.9734,
-          "center": 0.5,
-          "scale": 1.01653,
-          "url": "assets/ea532972-0335-4377-aba7-c7fd068dc68a.webp"
+          "groundAnchor": 0.93387,
+          "center": 0.55398,
+          "scale": 1.03676,
+          "contactFrame": 3,
+          "url": "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp"
         },
         "dodge": {
           "asset": "ea532972-0335-4377-aba7-c7fd068dc68a",
@@ -1156,6 +1235,46 @@
           "center": 0.5,
           "scale": 1,
           "url": "assets/40d34f1f-db6e-421f-9740-a750d9344df1.webp"
+        },
+        "punch": {
+          "asset": "f91f3335-19d0-482d-899b-e352b7d04a35",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.93387,
+          "center": 0.55398,
+          "scale": 1.03676,
+          "contactFrame": 3,
+          "url": "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp"
+        },
+        "kick": {
+          "asset": "f91f3335-19d0-482d-899b-e352b7d04a35",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.93387,
+          "center": 0.55398,
+          "scale": 1.03676,
+          "contactFrame": 3,
+          "url": "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp"
         }
       },
       "rules": {
@@ -1196,7 +1315,7 @@
       "url": "assets/fe0d6e22-9ac3-4438-adf2-cabb42918cbb.webp",
       "idleUrl": null,
       "heldUrl": null,
-      "actionsUrl": "assets/98bc3e71-10f7-4726-9b23-cc61cb2ce07d.webp"
+      "actionsUrl": "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp"
     }
   ],
   "combat": {
@@ -1311,6 +1430,39 @@
           ],
           "url": "assets/52c52968-9d05-4ec1-8f3c-b7b716f9d8e1.webp"
         },
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 0.98193,
+          "anchor": 0.9736,
+          "center": 0.51097,
+          "asset": "213ea51c-7b48-4efc-9d11-0c71c4118b76",
+          "url": "assets/213ea51c-7b48-4efc-9d11-0c71c4118b76.webp"
+        },
         "url": "assets/88264ade-2a5b-4592-9789-c99fb8036f2b.webp"
       },
       {
@@ -1384,6 +1536,39 @@
           "uk": "Броньований вартовий"
         },
         "mass": 2,
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 0.96127,
+          "anchor": 1.01075,
+          "center": 0.49836,
+          "asset": "19b988d0-9543-4770-9584-b7b23addf728",
+          "url": "assets/19b988d0-9543-4770-9584-b7b23addf728.webp"
+        },
         "url": "assets/3b913d71-d015-4af9-985c-57b0528e87da.webp"
       },
       {
@@ -1456,6 +1641,39 @@
           "uk": "Патрульний дрон"
         },
         "hover": 12,
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 0.98242,
+          "anchor": 1.04131,
+          "center": 0.49691,
+          "asset": "eae18346-1b85-49bb-90b7-d90e23a9a6be",
+          "url": "assets/eae18346-1b85-49bb-90b7-d90e23a9a6be.webp"
+        },
         "url": "assets/5cfc8ff1-bcec-4c34-beef-156a332c59a3.webp"
       },
       {
@@ -1470,12 +1688,12 @@
         "tell": 1.1,
         "cooldown": 1.8,
         "height": 165,
-        "asset": "89535f0a-343f-45a5-87fb-3397f5b8f6d7",
+        "asset": "0965157b-e538-41be-9189-07cce278bdde",
         "columns": 4,
         "rows": 5,
         "walkFrames": 8,
-        "anchor": 0.88,
-        "center": 0.5,
+        "anchor": 0.8794945647124408,
+        "center": 0.5042634725543101,
         "idleFrame": 8,
         "tellFrame": 9,
         "attackFrames": [
@@ -1498,7 +1716,41 @@
           "en": "Dock Warden",
           "uk": "Портовий наглядач"
         },
-        "url": "assets/89535f0a-343f-45a5-87fb-3397f5b8f6d7.webp"
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.23201,
+          "anchor": 0.86038,
+          "center": 0.55122,
+          "asset": "6948ed8a-66cc-488f-80c4-dfe916c2e568",
+          "url": "assets/6948ed8a-66cc-488f-80c4-dfe916c2e568.webp"
+        },
+        "baseScale": 0.9851716247139588,
+        "url": "assets/0965157b-e538-41be-9189-07cce278bdde.webp"
       },
       {
         "id": "daa0309e-bb95-4a4e-8ed9-2aea2afb9f86",
@@ -1539,6 +1791,39 @@
         "localizedName": {
           "en": "Head Gardener",
           "uk": "Головний садівник"
+        },
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.71457,
+          "anchor": 0.7605,
+          "center": 0.50418,
+          "asset": "71274b70-3dd6-4842-891d-fbc5900d4ab8",
+          "url": "assets/71274b70-3dd6-4842-891d-fbc5900d4ab8.webp"
         },
         "url": "assets/e7be1bd8-adc2-480a-9b3f-73ada9219d46.webp"
       },
@@ -1582,6 +1867,39 @@
           "en": "The Core",
           "uk": "Ядро"
         },
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.26933,
+          "anchor": 0.84404,
+          "center": 0.53151,
+          "asset": "183b17fe-9945-4255-83f3-4ba9600d0f0f",
+          "url": "assets/183b17fe-9945-4255-83f3-4ba9600d0f0f.webp"
+        },
         "url": "assets/6183b57b-299e-42d7-bf1a-85c6415cb0be.webp"
       },
       {
@@ -1596,12 +1914,12 @@
         "tell": 1.15,
         "cooldown": 2.1,
         "height": 120,
-        "asset": "a508d602-3a5c-4d36-82c2-ad954d3b5792",
+        "asset": "693cf1da-8671-4a94-bccf-8e88960b5fc8",
         "columns": 4,
         "rows": 4,
         "walkFrames": 8,
-        "anchor": 0.94,
-        "center": 0.5,
+        "anchor": 0.9399019348635981,
+        "center": 0.50159836558106,
         "idleFrame": 0,
         "tellFrame": 8,
         "attackFrames": [
@@ -1624,7 +1942,41 @@
           "en": "Demolition bot",
           "uk": "Підривник"
         },
-        "url": "assets/a508d602-3a5c-4d36-82c2-ad954d3b5792.webp"
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.22685,
+          "anchor": 0.90016,
+          "center": 0.50507,
+          "asset": "bd8a663f-6fcd-4e7f-bb48-77108b7e6532",
+          "url": "assets/bd8a663f-6fcd-4e7f-bb48-77108b7e6532.webp"
+        },
+        "baseScale": 1.003787878787879,
+        "url": "assets/693cf1da-8671-4a94-bccf-8e88960b5fc8.webp"
       },
       {
         "id": "b98963df-9a76-4c7b-ac5f-6ac673671489",
@@ -1683,6 +2035,39 @@
         },
         "radius": 85,
         "active": 0.65,
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.15461,
+          "anchor": 0.89342,
+          "center": 0.53542,
+          "asset": "b43860ce-6410-4ed9-b365-ab6236556101",
+          "url": "assets/b43860ce-6410-4ed9-b365-ab6236556101.webp"
+        },
         "url": "assets/eb56b296-e447-4927-9dbf-d84206e0fc04.webp"
       },
       {
@@ -1742,6 +2127,39 @@
         },
         "radius": 65,
         "active": 0.7,
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.07063,
+          "anchor": 0.9719,
+          "center": 0.56234,
+          "asset": "a684c923-0093-4325-8056-f380b62e1070",
+          "url": "assets/a684c923-0093-4325-8056-f380b62e1070.webp"
+        },
         "url": "assets/3a99ce0b-9969-412a-8328-f01bed280bdc.webp"
       },
       {
@@ -1801,6 +2219,39 @@
         },
         "radius": 65,
         "active": 0.6,
+        "actionAnimation": {
+          "columns": 4,
+          "rows": 4,
+          "idle": [
+            0,
+            1
+          ],
+          "tell": [
+            2,
+            3,
+            4
+          ],
+          "attack": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recover": [
+            13,
+            14,
+            15
+          ],
+          "scale": 1.25292,
+          "anchor": 0.87487,
+          "center": 0.47624,
+          "asset": "f84127e3-5a0b-47a6-8bc0-d356bbba3d49",
+          "url": "assets/f84127e3-5a0b-47a6-8bc0-d356bbba3d49.webp"
+        },
         "url": "assets/b3cf0be8-e0e5-43f2-8a51-5a26d6725e3f.webp"
       }
     ],
@@ -2417,6 +2868,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "5a076676-9f49-4d47-a495-2b36b5b41c8c",
+              "backing": null,
               "url": null
             }
           },
@@ -2460,6 +2912,15 @@
                 "top": 0.345,
                 "bottom": 0.775
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 0,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.webp"
             }
           },
@@ -2490,6 +2951,7 @@
               "cueSeconds": 0.55,
               "supportProp": "bdc4a590-cf45-4c4c-a1fd-ff1a3c210ecc",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -2519,6 +2981,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "ee07f267-9ca4-4fd4-8adc-e585ca371d4e",
+              "backing": null,
               "url": null
             },
             "coverProp": "ee07f267-9ca4-4fd4-8adc-e585ca371d4e"
@@ -2548,6 +3011,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -2570,7 +3034,8 @@
                 "cooldown": 1.8,
                 "supportCount": 2
               }
-            ]
+            ],
+            "bossType": "25d5e4ba-f07b-47fc-a29a-ef9deb8a8245"
           }
         ],
         "shops": [
@@ -2615,10 +3080,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#75eaff",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -2846,10 +3312,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#87eaff",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -2912,26 +3379,7 @@
             }
           }
         ],
-        "minigame": {
-          "kind": "water",
-          "x": 2500,
-          "duration": 54,
-          "useDifficulty": true,
-          "target": 20,
-          "damage": 10,
-          "reward": 35,
-          "name": {
-            "el": "Ψύξη φορτίου",
-            "en": "Cargo cooling",
-            "uk": "Охолодження вантажу"
-          },
-          "briefing": {
-            "el": "Σημάδεψε τα εχθρικά drones με τη συσκευή ψύξης: Μπουνιά για βολή, μοχλός για θέση. Απόφυγε τις συγκρούσεις. Γέμισε τον στόχο πριν λήξει ο χρόνος.",
-            "en": "Aim the coolant gun at hostile drones: Punch fires, stick moves. Avoid collisions. Reach the target before time expires.",
-            "uk": "Стріляй охолоджувачем у ворожі дрони: удар рукою — вогонь, джойстик — рух. Уникай зіткнень і досягни цілі вчасно."
-          },
-          "stationId": "abaa7601-2186-4e5a-9fb6-fa4c44314d4e"
-        },
+        "minigame": null,
         "storyColumns": 3,
         "storyRows": 2,
         "outroFrame": 3,
@@ -3006,7 +3454,44 @@
           "lightStart": 0.85,
           "lightEnd": 0.35,
           "endWeather": "stars",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.9,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.78,
+              "fog": 0.06,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.52,
+              "fog": 0.12,
+              "activity": 1.6,
+              "weather": "stars"
+            },
+            {
+              "at": 0.75,
+              "light": 0.26,
+              "fog": 0.18,
+              "activity": 1.2,
+              "weather": "stars"
+            },
+            {
+              "at": 1,
+              "light": 0.18,
+              "fog": 0.05,
+              "activity": 0.7,
+              "weather": "stars"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -3038,7 +3523,81 @@
                   "el": "Το ECHO-7 στέλνει μόνο θόρυβο. RO-0 και LUMA προσγειώνονται στην αποβάθρα: τα ρομπότ συντήρησης υπακούν σε ξένη εντολή.",
                   "en": "ECHO-7 broadcasts only static. RO-0 and LUMA land at the dock: maintenance robots obey a foreign command.",
                   "uk": "ECHO-7 передає лише шум. RO-0 і LUMA прибувають у док: ремонтні роботи виконують чужий наказ."
-                }
+                },
+                "shot": {
+                  "transition": "fade",
+                  "duration": 5,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 430,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 250,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3050,7 +3609,81 @@
                   "el": "Ο Επόπτης σωπαίνει. Το ίχνος οδηγεί στο θερμοκήπιο· ο σταθμός χάνει οξυγόνο. «Τόση φασαρία για ένα restart;» ρωτά η LUMA.",
                   "en": "The Overseer falls silent. The trail leads to the greenhouse; the station is losing oxygen. “All this trouble for a restart?” asks LUMA.",
                   "uk": "Наглядач замовкає. Слід веде до теплиці: станція втрачає кисень. «Стільки клопоту через перезапуск?» — питає LUMA."
-                }
+                },
+                "shot": {
+                  "transition": "wipe",
+                  "duration": 5,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 300,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 480,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3059,6 +3692,69 @@
           "columns": 2,
           "rows": 3,
           "frame": 0
+        },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "181ce2b2-84f8-45ad-bf62-6c39e3923e82",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 2,
+            "color": "#a3e1e8"
+          },
+          {
+            "kind": "steam",
+            "parent": "abaa7601-2186-4e5a-9fb6-fa4c44314d4e",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 2,
+            "color": "#a3e1e8"
+          }
+        ],
+        "vehicle": {
+          "enabled": true,
+          "kind": "skiff",
+          "x": 2500,
+          "exitX": 3300,
+          "duration": 32,
+          "speed": 260,
+          "damage": 12,
+          "asset": "278ef0ad-ed7c-4968-ab4c-27189bbbd74c",
+          "pilotAsset": "6703a701-7936-4cc2-bd32-6a701864510e",
+          "wallAsset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+          "wallFrame": 0,
+          "pilotRows": {
+            "aea9447d-e345-4b6b-962c-e5875cdb5e4a": 0,
+            "c31e0b68-264f-4e12-9903-685b22629f36": 1
+          },
+          "name": {
+            "el": "Διαδρομή συντήρησης",
+            "en": "Maintenance run",
+            "uk": "Технічний рейс"
+          },
+          "briefing": {
+            "el": "Ο διάδρομος φόρτωσης έχει αποκλειστεί. Επιβιβάσου στο σκάφος: Μοχλός για κίνηση, Μπουνιά για συνεχή βολή, Κλωτσιά για παλμό (40 ενέργεια), Άμυνα για ασπίδα. Και οι δύο παίκτες μπορούν να πυροβολούν.",
+            "en": "The cargo passage is blocked. Board the skiff: stick moves, Punch fires, Kick launches a pulse (40 charge), Guard shields. Both players can fire.",
+            "uk": "Вантажний прохід заблоковано. На борт: джойстик — рух, удар — вогонь, нога — імпульс (40 енергії), блок — щит. Стріляти можуть обоє."
+          },
+          "obstacleAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "enemyType": "442cb34a-b638-4422-8303-25f3c7eba741",
+          "seats": [
+            {
+              "x": 0.22,
+              "y": -0.17666666666666667
+            },
+            {
+              "x": -0.14,
+              "y": -0.17666666666666667
+            }
+          ],
+          "url": "assets/278ef0ad-ed7c-4968-ab4c-27189bbbd74c.webp",
+          "pilotUrl": "assets/6703a701-7936-4cc2-bd32-6a701864510e.webp",
+          "wallUrl": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp",
+          "obstacleUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "entryUrl": null,
         "groundRows": 1
@@ -3131,6 +3827,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "517a5d2b-f629-4a10-8926-9d6884f0223b",
+              "backing": null,
               "url": null
             }
           },
@@ -3174,6 +3871,15 @@
                 "top": 0.345,
                 "bottom": 0.775
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 1,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.webp"
             }
           },
@@ -3204,6 +3910,7 @@
               "cueSeconds": 0.55,
               "supportProp": "c875bc0a-ebca-4c9d-9fb0-5cb486d29f53",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -3233,6 +3940,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "f04e270d-a901-4fb3-9aba-8ee6fa068b8c",
+              "backing": null,
               "url": null
             },
             "coverProp": "f04e270d-a901-4fb3-9aba-8ee6fa068b8c"
@@ -3262,6 +3970,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -3284,7 +3993,8 @@
                 "cooldown": 1.8,
                 "supportCount": 2
               }
-            ]
+            ],
+            "bossType": "daa0309e-bb95-4a4e-8ed9-2aea2afb9f86"
           }
         ],
         "shops": [
@@ -3329,10 +4039,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#c2ef89",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -3560,10 +4271,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#8fffce",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -3627,24 +4339,27 @@
           }
         ],
         "minigame": {
-          "kind": "wind",
-          "x": 2500,
+          "kind": "water",
+          "mechanicsVersion": 1,
           "duration": 54,
           "useDifficulty": true,
-          "target": 10,
+          "target": 20,
           "damage": 10,
-          "reward": 35,
+          "reward": 20,
           "name": {
-            "el": "Ρύθμιση πίεσης",
-            "en": "Pressure control",
-            "uk": "Контроль тиску"
+            "el": "Ψύξη θερμοκηπίου",
+            "en": "Greenhouse coolant defence",
+            "uk": "Охолодження теплиці"
           },
           "briefing": {
-            "el": "Η βλάβη στον ανεμιστήρα σπρώχνει τον αέρα στον διάδρομο. Μάζεψε κυψέλες και κράτα Άμυνα όταν αρχίζουν οι ριπές. Χάνεις ζωή αν μείνεις εκτεθειμένος.",
-            "en": "The damaged fan forces air through the passage. Gather cells and hold Guard during gusts. Exposure costs health.",
-            "uk": "Пошкоджений вентилятор жене повітря коридором. Збирай елементи й тримай блок під час поривів. Відкритість коштує здоров’я."
+            "el": "Κράτα Μπουνιά για βολή · Κινήσου για σημάδι · Η δεξαμενή ξαναγεμίζει",
+            "en": "Hold Punch to fire · Move to aim · Tank refills",
+            "uk": "Тримай удар для стрільби · Рухайся для прицілу · Бак наповнюється"
           },
-          "stationId": "b718d461-a79f-4d2d-8a0b-ba332675b94f"
+          "x": 2500,
+          "stationId": "b718d461-a79f-4d2d-8a0b-ba332675b94f",
+          "artAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "artUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "storyColumns": 3,
         "storyRows": 2,
@@ -3721,7 +4436,44 @@
           "lightStart": 0.8,
           "lightEnd": 0.55,
           "endWeather": "wind",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.82,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.62,
+              "fog": 0.06,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.3,
+              "fog": 0.12,
+              "activity": 1.6,
+              "weather": "fireflies"
+            },
+            {
+              "at": 0.75,
+              "light": 0.55,
+              "fog": 0.18,
+              "activity": 1.2,
+              "weather": "fireflies"
+            },
+            {
+              "at": 1,
+              "light": 0.83,
+              "fog": 0.05,
+              "activity": 0.7,
+              "weather": "fireflies"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -3753,7 +4505,81 @@
                   "el": "Η πίεση πέφτει και οι καλλιέργειες κινδυνεύουν. Διασχίστε το θερμοκήπιο και επαναφέρετε την υποστήριξη ζωής.",
                   "en": "Pressure is falling and the crops are in danger. Cross the greenhouse and restore life support.",
                   "uk": "Тиск падає, рослинам загрожує небезпека. Перетніть теплицю й відновіть життєзабезпечення."
-                }
+                },
+                "shot": {
+                  "transition": "wipe",
+                  "duration": 5.4,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 430,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 250,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3765,7 +4591,81 @@
                   "el": "Ο αέρας επιστρέφει. Όμως νέες μονάδες συνεχίζουν να βγαίνουν από το μηχανοστάσιο.",
                   "en": "Air returns. Yet new units keep emerging from the machine hall.",
                   "uk": "Повітря повертається. Але з машинного залу виходять нові роботи."
-                }
+                },
+                "shot": {
+                  "transition": "iris",
+                  "duration": 5.4,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 300,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": -1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 480,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": -1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3775,6 +4675,27 @@
           "rows": 3,
           "frame": 1
         },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "54dc8145-82d3-4314-8d02-9b79477cabf4",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 4,
+            "color": "#a3e1e8"
+          },
+          {
+            "kind": "fan",
+            "parent": "b718d461-a79f-4d2d-8a0b-ba332675b94f",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 4,
+            "color": "#a3e1e8"
+          }
+        ],
+        "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
       },
@@ -3847,6 +4768,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "60b748d4-f16c-44a8-ab2f-4a24ee3ba6d8",
+              "backing": null,
               "url": null
             }
           },
@@ -3891,6 +4813,15 @@
                 "top": 0.345,
                 "bottom": 0.775
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 2,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.webp"
             }
           },
@@ -3922,6 +4853,7 @@
               "cueSeconds": 0.55,
               "supportProp": "856a3710-05cc-432b-aced-7eaac69f17d2",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -3952,6 +4884,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "d5760aa6-b709-4036-8093-bc897c400a17",
+              "backing": null,
               "url": null
             },
             "coverProp": "d5760aa6-b709-4036-8093-bc897c400a17"
@@ -3982,6 +4915,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -4049,10 +4983,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#75eaff",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -4280,10 +5215,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#ffb971",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -4347,24 +5283,27 @@
           }
         ],
         "minigame": {
-          "kind": "scooters",
-          "x": 2500,
+          "kind": "forest",
+          "mechanicsVersion": 1,
           "duration": 54,
           "useDifficulty": true,
           "target": 15,
           "damage": 10,
-          "reward": 35,
+          "reward": 20,
           "name": {
-            "el": "Κινούμενα φορτία",
-            "en": "Moving cargo",
-            "uk": "Рухомі вантажі"
+            "el": "Σπινθήρες και κινούμενα φορτία",
+            "en": "Sparks and rolling cargo",
+            "uk": "Іскри та рухомі вантажі"
           },
           "briefing": {
-            "el": "Οι ταινίες στέλνουν φορτία στον διάδρομο. Κοίτα την προειδοποίηση, άλλαξε λωρίδα, πήδα ή χτύπα τα εισερχόμενα drones.",
-            "en": "Conveyors send cargo into the passage. Watch the warning, change lane, jump or strike incoming drones.",
-            "uk": "Конвеєри викидають вантажі в прохід. Стеж за попередженням, змінюй смугу, стрибай або бий дрони."
+            "el": "Πιάσε τα φώτα · Πήδα τα εμπόδια · Κοίτα και τις δύο άκρες",
+            "en": "Catch lights · Jump obstacles · Watch both edges",
+            "uk": "Лови вогники · Перестрибуй перешкоди · Стеж за обома краями"
           },
-          "stationId": "b86744f2-2fb5-4663-90e9-7463f9e5335c"
+          "x": 2500,
+          "stationId": "b86744f2-2fb5-4663-90e9-7463f9e5335c",
+          "artAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "artUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "storyColumns": 3,
         "storyRows": 2,
@@ -4492,7 +5431,44 @@
           "lightStart": 0.75,
           "lightEnd": 0.32,
           "endWeather": "dust",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.76,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.6,
+              "fog": 0.06,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.38,
+              "fog": 0.12,
+              "activity": 1.6,
+              "weather": "dust"
+            },
+            {
+              "at": 0.75,
+              "light": 0.25,
+              "fog": 0.18,
+              "activity": 1.2,
+              "weather": "dust"
+            },
+            {
+              "at": 1,
+              "light": 0.42,
+              "fog": 0.05,
+              "activity": 0.7,
+              "weather": "dust"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -4528,25 +5504,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "walk",
-                    "x": 260,
-                    "fromX": -150,
+                    "x": 430,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "run",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "walk",
-                    "x": 430,
-                    "fromX": -320,
+                    "x": 250,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "run",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "iris",
+                  "duration": 5.8,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           },
@@ -4562,25 +5590,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "run",
-                    "x": 720,
-                    "fromX": 160,
+                    "x": 300,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "run",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "run",
-                    "x": 840,
-                    "fromX": 320,
+                    "x": 480,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "run",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "cut",
+                  "duration": 5.8,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           }
@@ -4591,6 +5671,27 @@
           "rows": 3,
           "frame": 2
         },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "dab90e1c-4827-47d5-b77b-43ce04a94189",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 2,
+            "color": "#ffc08a"
+          },
+          {
+            "kind": "steam",
+            "parent": "b86744f2-2fb5-4663-90e9-7463f9e5335c",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 2,
+            "color": "#ffc08a"
+          }
+        ],
+        "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
       },
@@ -4663,6 +5764,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "a0a1f85b-b7c4-4e79-9283-d1e7d7de1540",
+              "backing": null,
               "url": null
             }
           },
@@ -4707,6 +5809,15 @@
                 "top": 0.38,
                 "bottom": 0.735
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 3,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/60a8640b-ad4c-49d9-b850-7b32bb5deb67.webp"
             }
           },
@@ -4738,6 +5849,7 @@
               "cueSeconds": 0.55,
               "supportProp": "f0444780-6209-4964-b17e-e7f3b1ff3d12",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -4768,6 +5880,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "a44412b2-bd14-4e7e-b1c4-7f34826fc75f",
+              "backing": null,
               "url": null
             },
             "coverProp": "a44412b2-bd14-4e7e-b1c4-7f34826fc75f"
@@ -4798,6 +5911,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -4865,10 +5979,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#75eaff",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -5096,10 +6211,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#95ddff",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -5163,24 +6279,27 @@
           }
         ],
         "minigame": {
-          "kind": "wind",
-          "x": 2500,
+          "kind": "ruins",
+          "mechanicsVersion": 1,
           "duration": 54,
           "useDifficulty": true,
-          "target": 10,
+          "target": 18,
           "damage": 10,
-          "reward": 35,
+          "reward": 20,
           "name": {
-            "el": "Μαγνητική καταιγίδα",
-            "en": "Magnetic storm",
-            "uk": "Магнітна буря"
+            "el": "Θραύσματα στον εξωτερικό διάδρομο",
+            "en": "Hull fragment storm",
+            "uk": "Уламки на зовнішньому проході"
           },
           "briefing": {
-            "el": "Οι μαγνητικοί παλμοί παρασύρουν αντικείμενα. Μάζεψε κυψέλες και κράτα Άμυνα στις ριπές για να σταθεροποιηθείς.",
-            "en": "Magnetic pulses drag objects along the hull. Gather cells and hold Guard during gusts to stay stable.",
-            "uk": "Магнітні імпульси тягнуть предмети корпусом. Збирай елементи й тримай блок під час поривів."
+            "el": "Χτύπα τα θραύσματα χαμηλά · Πιάσε όσα σπάσεις · Απόφυγε τους κύκλους",
+            "en": "Strike low fragments · Collect broken pieces · Avoid marked drops",
+            "uk": "Бий низькі уламки · Збирай розбиті · Уникай позначених місць"
           },
-          "stationId": "f159d12d-941e-4008-bd03-3c7d52fe67b4"
+          "x": 2500,
+          "stationId": "f159d12d-941e-4008-bd03-3c7d52fe67b4",
+          "artAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "artUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "storyColumns": 3,
         "storyRows": 2,
@@ -5308,7 +6427,44 @@
           "lightStart": 0.78,
           "lightEnd": 0.4,
           "endWeather": "stars",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.85,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.7,
+              "fog": 0.06,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.42,
+              "fog": 0.12,
+              "activity": 1.6,
+              "weather": "stars"
+            },
+            {
+              "at": 0.75,
+              "light": 0.18,
+              "fog": 0.18,
+              "activity": 1.2,
+              "weather": "stars"
+            },
+            {
+              "at": 1,
+              "light": 0.3,
+              "fog": 0.05,
+              "activity": 0.7,
+              "weather": "stars"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -5344,25 +6500,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "walk",
-                    "x": 260,
-                    "fromX": -150,
+                    "x": 430,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "walk",
-                    "x": 430,
-                    "fromX": -320,
+                    "x": 250,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "cut",
+                  "duration": 6.2,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           },
@@ -5378,25 +6586,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "run",
-                    "x": 720,
-                    "fromX": 160,
+                    "x": 300,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "run",
-                    "x": 840,
-                    "fromX": 320,
+                    "x": 480,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "fade",
+                  "duration": 6.2,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           }
@@ -5407,6 +6667,27 @@
           "rows": 3,
           "frame": 3
         },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "7596402f-1a9f-4a30-81d1-3ed606972fe0",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 2,
+            "color": "#a3e1e8"
+          },
+          {
+            "kind": "steam",
+            "parent": "f159d12d-941e-4008-bd03-3c7d52fe67b4",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 2,
+            "color": "#a3e1e8"
+          }
+        ],
+        "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
       },
@@ -5479,6 +6760,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "5b716489-d0b6-4c5d-a59f-bf5e891f6b66",
+              "backing": null,
               "url": null
             }
           },
@@ -5523,6 +6805,15 @@
                 "top": 0.345,
                 "bottom": 0.77
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 4,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/7fd2c6c4-5ba1-4840-bd87-f234f726c0c2.webp"
             }
           },
@@ -5554,6 +6845,7 @@
               "cueSeconds": 0.55,
               "supportProp": "2d7ddb72-9538-41e2-b56e-c9b313614b4d",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -5584,6 +6876,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "94e8a6a0-75d3-4c1f-bfc6-6ca03b0c0995",
+              "backing": null,
               "url": null
             },
             "coverProp": "94e8a6a0-75d3-4c1f-bfc6-6ca03b0c0995"
@@ -5614,6 +6907,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -5681,10 +6975,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#ffb36a",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -5912,10 +7207,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#bd9dff",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -5980,23 +7276,26 @@
         ],
         "minigame": {
           "kind": "scooters",
-          "x": 2500,
+          "mechanicsVersion": 1,
           "duration": 54,
           "useDifficulty": true,
           "target": 15,
           "damage": 10,
-          "reward": 35,
+          "reward": 20,
           "name": {
-            "el": "Παλμοί ασφαλείας",
-            "en": "Security pulses",
-            "uk": "Імпульси безпеки"
+            "el": "Ταχυμεταφορείς αρχείου",
+            "en": "Archive express couriers",
+            "uk": "Кур’єри архіву"
           },
           "briefing": {
-            "el": "Οι καταγραφείς εξαπολύουν drones ασφαλείας. Άλλαξε λωρίδα και εξουδετέρωσέ τα με χτυπήματα. Πρόσεχε την ένδειξη άφιξης.",
-            "en": "Recorders release security drones. Change lanes and strike them down. Watch the arrival warning.",
-            "uk": "Реєстратори випускають охоронні дрони. Змінюй смугу й збивай їх ударами. Стеж за попередженням."
+            "el": "Άλλαξε λωρίδα ή πήδα · Χτύπα τους οδηγούς · Η κίνηση έρχεται και από πίσω",
+            "en": "Change lane or jump · Strike riders · Traffic also comes from behind",
+            "uk": "Змінюй смугу або стрибай · Бий водіїв · Рух іде й ззаду"
           },
-          "stationId": "977ac609-701f-4eb9-b024-bbd28f941136"
+          "x": 2500,
+          "stationId": "977ac609-701f-4eb9-b024-bbd28f941136",
+          "artAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "artUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "storyColumns": 3,
         "storyRows": 2,
@@ -6125,7 +7424,44 @@
           "lightStart": 0.65,
           "lightEnd": 0.25,
           "endWeather": "clear",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.5,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.3,
+              "fog": 0.12,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.18,
+              "fog": 0.24,
+              "activity": 1.6,
+              "weather": "fog"
+            },
+            {
+              "at": 0.75,
+              "light": 0.38,
+              "fog": 0.36,
+              "activity": 1.2,
+              "weather": "fog"
+            },
+            {
+              "at": 1,
+              "light": 0.6,
+              "fog": 0.1,
+              "activity": 0.7,
+              "weather": "fog"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -6161,25 +7497,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "walk",
-                    "x": 260,
-                    "fromX": -150,
+                    "x": 430,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "walk",
-                    "x": 430,
-                    "fromX": -320,
+                    "x": 250,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 2,
-                    "face": 1
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "fade",
+                  "duration": 6.6,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           },
@@ -6195,25 +7583,77 @@
                 "actors": [
                   {
                     "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
-                    "action": "run",
-                    "x": 720,
-                    "fromX": 160,
+                    "x": 300,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": -1
+                      }
+                    ]
                   },
                   {
                     "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
-                    "action": "run",
-                    "x": 840,
-                    "fromX": 320,
+                    "x": 480,
                     "y": 490,
-                    "height": 195,
-                    "enterSeconds": 3,
-                    "face": 1
+                    "height": 175,
+                    "action": "run",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": -1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "shot": {
+                  "transition": "wipe",
+                  "duration": 6.6,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                }
               }
             ]
           }
@@ -6223,6 +7663,27 @@
           "rows": 3,
           "frame": 4
         },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "4123107a-9e72-4d53-a7c8-ba381f204b57",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 2,
+            "color": "#bd9dff"
+          },
+          {
+            "kind": "steam",
+            "parent": "977ac609-701f-4eb9-b024-bbd28f941136",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 2,
+            "color": "#bd9dff"
+          }
+        ],
+        "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
       },
@@ -6294,6 +7755,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "b71a48b6-b310-4e94-9383-6aa282770d73",
+              "backing": null,
               "url": null
             }
           },
@@ -6337,6 +7799,15 @@
                 "top": 0.345,
                 "bottom": 0.775
               },
+              "backing": {
+                "asset": "c657ad52-8d71-4b9c-9c12-c9a9e467257d",
+                "columns": 3,
+                "rows": 2,
+                "frame": 5,
+                "width": 800,
+                "anchor": 0.96,
+                "url": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp"
+              },
               "url": "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.webp"
             }
           },
@@ -6367,6 +7838,7 @@
               "cueSeconds": 0.55,
               "supportProp": "a1c63d62-5a0b-475c-9129-c3002d2ac3b5",
               "beamY": 220.5,
+              "backing": null,
               "url": null
             }
           },
@@ -6396,6 +7868,7 @@
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "0267f940-ff61-44b1-8d43-8f7c6fa8ec07",
+              "backing": null,
               "url": null
             },
             "coverProp": "0267f940-ff61-44b1-8d43-8f7c6fa8ec07"
@@ -6425,6 +7898,7 @@
               "exitX": 5060,
               "exitY": 440,
               "cueSeconds": 0.55,
+              "backing": null,
               "url": null
             },
             "healthPhases": true,
@@ -6447,7 +7921,8 @@
                 "cooldown": 1.8,
                 "supportCount": 2
               }
-            ]
+            ],
+            "bossType": "6d2c2a4d-4949-46a9-a46e-42b50bf3a5ca"
           }
         ],
         "shops": [
@@ -6492,10 +7967,11 @@
             "generatedMaterial": false,
             "emission": {
               "color": "#ffb36a",
-              "radius": 90,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -55
+              "y": -55,
+              "groundPool": true
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -6723,10 +8199,11 @@
             "anchor": 0.97,
             "emission": {
               "color": "#ffb971",
-              "radius": 110,
-              "intensity": 0.25,
+              "radius": 140,
+              "intensity": 0.38,
               "x": 0,
-              "y": -70
+              "y": -70,
+              "groundPool": true
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -6790,24 +8267,27 @@
           }
         ],
         "minigame": {
-          "kind": "ruins",
-          "x": 2500,
+          "kind": "wind",
+          "mechanicsVersion": 1,
           "duration": 54,
           "useDifficulty": true,
-          "target": 18,
+          "target": 10,
           "damage": 10,
-          "reward": 35,
+          "reward": 20,
           "name": {
-            "el": "Θραύσματα πυρήνα",
-            "en": "Core debris",
-            "uk": "Уламки ядра"
+            "el": "Ριπές εξαερισμού",
+            "en": "Ventilation surges",
+            "uk": "Пориви вентиляції"
           },
           "briefing": {
-            "el": "Η οροφή ραγίζει από τη θερμότητα. Τα σημάδια δείχνουν πού θα πέσουν τα θραύσματα. Απόφυγε ή χτύπα τα πριν προσγειωθούν.",
-            "en": "Heat cracks the ceiling. Markers show where debris will fall. Dodge or strike it before landing.",
-            "uk": "Від жару тріскається стеля. Позначки показують місця падіння уламків. Ухиляйся або розбивай їх до приземлення."
+            "el": "Κράτα Άμυνα στις ριπές · Μάζεψε τις κυψέλες · Το άλμα αυξάνει την παράσυρση",
+            "en": "Hold Guard in gusts · Gather cells · Jumping increases drift",
+            "uk": "Тримай блок у поривах · Збирай елементи · У стрибку зносить сильніше"
           },
-          "stationId": "ef2746ad-d81b-47cf-a02b-aeed27421f6e"
+          "x": 2500,
+          "stationId": "ef2746ad-d81b-47cf-a02b-aeed27421f6e",
+          "artAsset": "7cfabed6-c3f8-4e39-b58e-01cb142019d8",
+          "artUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
         "storyColumns": 3,
         "storyRows": 2,
@@ -6884,7 +8364,44 @@
           "lightStart": 0.6,
           "lightEnd": 0.22,
           "endWeather": "fog",
-          "weatherAt": 0.5
+          "weatherAt": 0.5,
+          "keyframes": [
+            {
+              "at": 0,
+              "light": 0.68,
+              "fog": 0,
+              "activity": 0.5,
+              "weather": "clear"
+            },
+            {
+              "at": 0.25,
+              "light": 0.44,
+              "fog": 0.06,
+              "activity": 1,
+              "weather": "clear"
+            },
+            {
+              "at": 0.5,
+              "light": 0.22,
+              "fog": 0.12,
+              "activity": 1.6,
+              "weather": "wind"
+            },
+            {
+              "at": 0.75,
+              "light": 0.18,
+              "fog": 0.18,
+              "activity": 1.2,
+              "weather": "wind"
+            },
+            {
+              "at": 1,
+              "light": 0.72,
+              "fog": 0.05,
+              "activity": 0.7,
+              "weather": "wind"
+            }
+          ]
         },
         "cinematicActors": [
           {
@@ -6916,7 +8433,81 @@
                   "el": "Το πλήρωμα είναι ζωντανό στον θάλαμο διαφυγής! Ο Πυρήνας έχει υπερθερμανθεί. Ανοίξτε τη διαδρομή πριν την κατάρρευση.",
                   "en": "The crew is alive in the escape chamber! The Core is overheating. Open the route before collapse.",
                   "uk": "Екіпаж живий у рятувальній камері! Ядро перегрівається. Відкрийте шлях до обвалу."
-                }
+                },
+                "shot": {
+                  "transition": "wipe",
+                  "duration": 7,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.43,
+                    0.51,
+                    1.04
+                  ],
+                  "to": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 430,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -90,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 430,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 250,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": -270,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6,
+                        "x": 250,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -6928,7 +8519,81 @@
                   "el": "Ο Πυρήνας σβήνει με ασφάλεια. Οι θύρες διαφυγής ανοίγουν και το πρώτο καθαρό σήμα διασχίζει τα άστρα. Ο RO-0 ζητά διάλειμμα φόρτισης. Η LUMA έχει ήδη συμπληρώσει την αίτηση άδειας.",
                   "en": "The Core shuts down safely. Escape doors open and the first clear signal crosses the stars. RO-0 asks for a charging break. LUMA has already filed the leave request.",
                   "uk": "Ядро безпечно вимикається. Рятувальні двері відчиняються, і перший чистий сигнал летить до зірок. RO-0 просить перерву на заряджання. LUMA вже подала заяву на відпустку."
-                }
+                },
+                "shot": {
+                  "transition": "iris",
+                  "duration": 7,
+                  "transitionSeconds": 0.65,
+                  "from": [
+                    0.57,
+                    0.48,
+                    1.18
+                  ],
+                  "to": [
+                    0.48,
+                    0.47,
+                    1.04
+                  ],
+                  "letterbox": true
+                },
+                "actors": [
+                  {
+                    "hero": "aea9447d-e345-4b6b-962c-e5875cdb5e4a",
+                    "x": 300,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 180,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 2.8,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.4,
+                        "x": 530,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  },
+                  {
+                    "hero": "c31e0b68-264f-4e12-9903-685b22629f36",
+                    "x": 480,
+                    "y": 490,
+                    "height": 175,
+                    "action": "walk",
+                    "face": 1,
+                    "keyframes": [
+                      {
+                        "at": 0,
+                        "x": 340,
+                        "action": "walk",
+                        "face": 1
+                      },
+                      {
+                        "at": 3.0999999999999996,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      },
+                      {
+                        "at": 4.6000000000000005,
+                        "x": 700,
+                        "action": "idle",
+                        "face": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -6938,6 +8603,27 @@
           "rows": 3,
           "frame": 5
         },
+        "ambient": [
+          {
+            "kind": "screen",
+            "parent": "29fa735b-9b4b-47bc-984d-04db2b7ed8bf",
+            "x": 0,
+            "y": -55,
+            "size": 18,
+            "speed": 2,
+            "color": "#a3e1e8"
+          },
+          {
+            "kind": "steam",
+            "parent": "ef2746ad-d81b-47cf-a02b-aeed27421f6e",
+            "x": 0,
+            "y": -90,
+            "size": 22,
+            "speed": 2,
+            "color": "#a3e1e8"
+          }
+        ],
+        "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
       }
