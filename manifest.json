@@ -1,17 +1,17 @@
 {
   "kind": "campaign",
   "projectId": "e25f8361-4758-4b8c-85a0-fad69e5b4546",
-  "revision": 257,
-  "levels": 6,
-  "createdAt": "2026-11-30T22:25:25.364Z",
+  "revision": 279,
+  "levels": 8,
+  "createdAt": "2026-12-01T17:03:07.488Z",
   "files": {
     "assets/a014ac19-d34d-4bfa-9771-96edcc0641cc.png": "1dec875e237b911aa1dac6e71a26fa1f04aceb2c1ef537bc5749b2f36efc7dec",
     "assets/enemies.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-    "index.html": "0442d36698eda4849a5778477d8a33cbb6732fa0e0f4b864a155f30b482c257b",
+    "index.html": "60f75370e28c85e4e27103054f5ac1f0e02426cecd0c38334672b95ac3ca3807",
     "manifest-el.webmanifest": "7fed06fc9d93aa09403d3d078f6d6303a100ed3b33f8769cbbdcfb183d6586de",
     "manifest-en.webmanifest": "c01de0703ad958688c21bcd8f6898fa3ba57f5099615ce1ce55462c74ea11dd8",
     "manifest-uk.webmanifest": "d65d6158433e503f227461e44850a03e950161144ec317457c0de11b2bb8d15c",
-    "game.json": "637a29f7fd5a462df11ddfb49763457e3a25eccb81d12c1007addd2f51cf097f",
+    "game.json": "3d94e49ac476e36d00f997641230a56a834c572de9e3dd4441aed29bf1de18ad",
     "assets/2dcc46fa-fc60-4a39-a542-597debfe87aa.webp": "b108ecd1594173d31f79a98e5cf55242be8263608c8a2d2f396d087561d87293",
     "assets/62a93f79-9d8d-4a06-9c7d-a83cb9cba9f4.webp": "651333da4e9bcc4294dffde6fab31efd954e3c0d7fa82b014e6f83c749b28379",
     "assets/2814befc-1524-4897-814e-ac30d65813d4.webp": "641c1d217ea17ea3017bc35d07bccb4c9fafb66c7fdd2e33c58de101c7117d11",
@@ -22,6 +22,8 @@
     "assets/1a6aeea9-ae3b-48b2-9242-e180441e5c72.webp": "8e9741adf12f2c1751ee16006fcebeda07489083632d558fb1c33a9a2210dfdc",
     "assets/1f5c3956-2bc9-4262-a8ee-f4786cb09f0c.webp": "7cc852620783174dd261f17be16e01775d06a4bdbdcf7adfc8283e5963c267fc",
     "assets/43e286e3-61b7-4a18-9e3f-3d8b7c69882c.webp": "c2113530d8f08bb1f32eecdeead799c3b834fce78c787a5feaf36bff7e05efe6",
+    "assets/211d4cb6-138e-44e0-930a-fa1125ce434a.webp": "bbfa9f9407b245680d8366fcb0c55eb5813292ad2d4058bbdbfc0252a9c5051f",
+    "assets/7f4717b8-2ffd-49aa-9587-c5dde29a0c7d.webp": "eebcc633bf49b9c7ab10da6677c46b40190eca96a128e47830c37b7cc63f2d11",
     "assets/fe0d6e22-9ac3-4438-adf2-cabb42918cbb.webp": "53ed35184c15d034030094036d451e61f0f413d06a9781ff156b17115a62a1ca",
     "assets/f91f3335-19d0-482d-899b-e352b7d04a35.webp": "ea2f6d6c81dd90aaf7a40bf0175f6459fe25d99aba5f6e2e1f13e35602015a13",
     "assets/e7b7984b-1fb5-42fe-b872-854e5979cb01.webp": "856718cb32ec40575ed21780ce8d4f78eb91dc10013a6f7d44ffa2d9a3b714a3",
@@ -30,6 +32,8 @@
     "assets/06717971-cb69-4f80-afe4-a00a126699f3.webp": "e08233254ded99148e826bf6040a6d2e31533a77f127427952ff213fdd86e887",
     "assets/6d38174d-7612-4c9f-8a6f-fd23a9741eee.webp": "a527b85337280ed85f50be097bb2300100563c6da5fead98931de223aab3ad89",
     "assets/40d34f1f-db6e-421f-9740-a750d9344df1.webp": "bd9187829e90e845636c25e6e2bde537beda703e0aba15ff268fb5fce5bf965f",
+    "assets/97985a48-4db2-426e-9859-e128467b34e3.webp": "c6df8b75459074346d0f51473e58dd641ac28d4d88a3fc7c5739d797d82be80f",
+    "assets/50a08f67-bb85-4cde-b310-ee1508f27164.webp": "e9bcbd076026e82c2a5ceb130e60f6050a2be334495714fd67c57345163be8b2",
     "assets/88264ade-2a5b-4592-9789-c99fb8036f2b.webp": "772e3e53f2e85593831390513e4a7b303fbbafd1637dc0856cc7cc3f5914db90",
     "assets/213ea51c-7b48-4efc-9d11-0c71c4118b76.webp": "9dbb87b59ccf652ccbeaa5f1600e6f02a035e5cf495f34e96d55eb2d2adae7c5",
     "assets/4d4ab54a-a30d-48c6-9e6a-55a7cead7b1f.webp": "971c4def5846aa93d0e10c148d6b768f8e5cc1fe4e773643da1c29663301a33b",
@@ -57,7 +61,7 @@
     "assets/d257aef8-ec7a-4c42-b857-b01b5b83b409.webp": "9e1fa6ef823a96f2167c6db651795387a9c77ca72f8383303d0eacf7e17c4aff",
     "assets/e01b6145-8511-4f5a-baeb-ef5b25b975b7.webp": "729dbd8259eb1976c7f135db8cd960023e6cdf5787f4a537b0f35d9996a1645c",
     "assets/278ef0ad-ed7c-4968-ab4c-27189bbbd74c.webp": "b0064fed88c9768a9e2f5d77ea6529c3d1fbe8c0ed977e843fdde0036e372472",
-    "assets/6703a701-7936-4cc2-bd32-6a701864510e.webp": "c040127d6800951dffa346b5a5e6c176a2f6e5ddfba4e17487dea6a6f0c3081f",
+    "assets/dc5ab414-ef03-4a12-880f-7987100715a0.webp": "ef04678aa8c28b62a923ed47ff6b0d02264354556ca23c75970187f8baf2844a",
     "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp": "0cf3725cc6b917dd4094a266246a1ffc9eebc5652ea619b523c6073917844c1b",
     "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp": "e6a6d7823f22dc1737330e384178c72a7373738489bf5c24601bf0310c233cb0",
     "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.webp": "1f5534cadc921d6b54d01ec01abaa4445c943687edf5557ee84c20290472840d",
@@ -77,32 +81,37 @@
     "assets/9e726f63-a65f-42a5-b88f-94b55d064e53.webp": "4963caee154656def533823d87d03ec38e1ada1def0525ded9c16d7b99d6d300",
     "assets/7fd2c6c4-5ba1-4840-bd87-f234f726c0c2.webp": "54d9a2585408de53ae8585d467ae59a4386011e183876719a5006badeb9a3e0e",
     "assets/44a59360-0f89-4444-b3ba-efa1aaea448d.webp": "853cb0158925fb349cbc3e7022f5bad90a59a48fcae2d0ee4ae604c8d15570f3",
+    "assets/ed2b4401-a809-449d-a1f2-288f8fe9c2c2.webp": "d090b01418f94d05ae8eb9c64fde293b36b406a66abc6167166e511d270faf63",
+    "assets/e0a404bc-60e2-42cd-8044-c8abc14e36b0.webp": "9d14bab857b93db59f50299f951636807555c8ed6c716751582c451b719317e6",
+    "assets/f5a88cb2-9cbd-4ee4-9a42-846956f59f0a.webp": "e4ed6899b47350195605db79fae494507833d451d0f86cd02b94ef4f3eae3267",
     "assets/2438d0af-2b9e-49b9-b4df-b816e366fc2b.webp": "0202ad95e72483797649895d3a33a32615793170e799c9b696be3f207fa44e8b",
-    "runtime/0e782923a0a3e0a1/actions.mjs": "49b1d7f0166302b580bf604ae0d7e24d60c55ceb5dacddcaea4e7f100b5974e0",
-    "runtime/0e782923a0a3e0a1/app-manifest.mjs": "81b65c6a921cc30a26fe6cd9d356aaaf2a418308cd0003a3880bc096c1ad5041",
-    "runtime/0e782923a0a3e0a1/campaign.mjs": "eabc449571450a0afbc2c99c5ffaeeacb28e9444fe2dba16c2b5f705ba01bd09",
-    "runtime/0e782923a0a3e0a1/challenges.mjs": "7a26225a63511d593a0865cfe848231c33316cecfb8589c33c251129a29e4945",
-    "runtime/0e782923a0a3e0a1/cinematics.mjs": "902df101a8c76ccfdf57f9ce17f3d4698770a112cf66a08f7d086ce030b666a0",
-    "runtime/0e782923a0a3e0a1/collection.mjs": "06597dc1159aefb61b71b7520da4cc0ba954b8521265a79a921ca2ef72f521c8",
-    "runtime/0e782923a0a3e0a1/combat-view.mjs": "200f89b60a649c26cec4d547c3dee45c7c90aae749ef7d39c31c0a14b40fa697",
-    "runtime/0e782923a0a3e0a1/combat.mjs": "737b752da780105d833aaa48b0fadf0498c17db20abe1617f5ae86d73fddab31",
-    "runtime/0e782923a0a3e0a1/enemy-animation.mjs": "b9618457540d40fc5cfec91e7cd5674d85c4ec624eb08b36495c7af4fde6bafb",
-    "runtime/0e782923a0a3e0a1/entrances.mjs": "a302f5f7e95a8c96e87ed7e6858a47a0451969adb3b90addc8c946930e39d04f",
-    "runtime/0e782923a0a3e0a1/environment.mjs": "5fbc41bc5695113829583a73ef5151140d38530764e07cca19a6c35551c7983c",
-    "runtime/0e782923a0a3e0a1/game-audio.mjs": "8e2baadb8b3969474069cbe745a3b6f1b1fe08910557eccc0d7d2708c9b853bd",
-    "runtime/0e782923a0a3e0a1/game-view.mjs": "a02501ac4d3181e256bb2a06c5919d48245aa09bbd0b34cf7dd78db69b0dba3a",
-    "runtime/0e782923a0a3e0a1/game.css": "9a21ee4721a87260ed43a17ec14ff2d804f0a22eaeab9af7ec76af832cf243f5",
-    "runtime/0e782923a0a3e0a1/game.mjs": "ea4076d854008c4c611f1c54595696a8c7a6d689144f4a3205bff9f27c039d0d",
-    "runtime/0e782923a0a3e0a1/icons.mjs": "3a67ea6b5bfd7d3b82d2384ec7d1a9c99d72292f67b21c94b6786b0ebf86950a",
-    "runtime/0e782923a0a3e0a1/interaction.mjs": "1421c124439cf3dbf345a010dda80ec465e1ea0b5cef3eeb390ffed837414a2d",
-    "runtime/0e782923a0a3e0a1/minigame-library.mjs": "f64e4b24d921aa934d9ad0a8e3fdd65cdb6d81e35910ef0cc004ca3f1a4b14ce",
-    "runtime/0e782923a0a3e0a1/minigame-view.mjs": "6242914ae0963e0cda3dce217ed3971da89012388557686267ee630e3a20fd22",
-    "runtime/0e782923a0a3e0a1/presentation.mjs": "01f19d2a5fbecdd131ec10bff0549d110e65fe3bc89d6d620b64c56a2dac9270",
-    "runtime/0e782923a0a3e0a1/rules.mjs": "8f812d86b1b1870c493712bf4407773159344f0c6bd6c2e989a400ef7be088b5",
-    "runtime/0e782923a0a3e0a1/scene-entry.mjs": "02dafe0fbda3841690f4067ba511e0d0f08dab5ce6fdf7e30699ce272345470c",
-    "runtime/0e782923a0a3e0a1/tactics.mjs": "424eb370a9a3e8903cb5ba372b473d65ea89c743c453dbca0a1a0b4ba9d705d4",
-    "runtime/0e782923a0a3e0a1/touch-input.mjs": "50376abe95216a86321fde3839f17704e1825b080bfd7dfc7977c527a9d06176",
-    "runtime/0e782923a0a3e0a1/vehicle.mjs": "3ef8a85f11edace59cf254b3a067667672e9028a9e8c4e6585f0ffe62f1da3e6"
+    "runtime/7cce4544d10219b6/actions.mjs": "b28f07d018518e23fd371febdaa40c93e660551c8345ad2d562d1645e7568d3e",
+    "runtime/7cce4544d10219b6/app-manifest.mjs": "81b65c6a921cc30a26fe6cd9d356aaaf2a418308cd0003a3880bc096c1ad5041",
+    "runtime/7cce4544d10219b6/campaign.mjs": "3527d9180ac646a842661c3adcd5c8367c8110d13e0a2c579772c8c26b966c9d",
+    "runtime/7cce4544d10219b6/challenges.mjs": "7a26225a63511d593a0865cfe848231c33316cecfb8589c33c251129a29e4945",
+    "runtime/7cce4544d10219b6/cinematics.mjs": "902df101a8c76ccfdf57f9ce17f3d4698770a112cf66a08f7d086ce030b666a0",
+    "runtime/7cce4544d10219b6/collection.mjs": "06597dc1159aefb61b71b7520da4cc0ba954b8521265a79a921ca2ef72f521c8",
+    "runtime/7cce4544d10219b6/combat-view.mjs": "200f89b60a649c26cec4d547c3dee45c7c90aae749ef7d39c31c0a14b40fa697",
+    "runtime/7cce4544d10219b6/combat.mjs": "737b752da780105d833aaa48b0fadf0498c17db20abe1617f5ae86d73fddab31",
+    "runtime/7cce4544d10219b6/enemy-animation.mjs": "b9618457540d40fc5cfec91e7cd5674d85c4ec624eb08b36495c7af4fde6bafb",
+    "runtime/7cce4544d10219b6/entrances.mjs": "a302f5f7e95a8c96e87ed7e6858a47a0451969adb3b90addc8c946930e39d04f",
+    "runtime/7cce4544d10219b6/environment.mjs": "107d9e568a8804ce9010a90ee3935896bea8dc228f62382e7f476d238824ab43",
+    "runtime/7cce4544d10219b6/game-audio.mjs": "694217f9b011f6bfc837fa15b3b81911ad9338b992da5d0c7bcc6dc2131abe07",
+    "runtime/7cce4544d10219b6/game-view.mjs": "68623625316b5043c4733f7240fc8385b5efdebd8574926a38c00bc98e84bdb1",
+    "runtime/7cce4544d10219b6/game.css": "a05c8c017e26f739e470e831fbceda8a9f4b8368600e3049a4104c15571350bd",
+    "runtime/7cce4544d10219b6/game.mjs": "b08609c22668027aaba48a12cfe46f8cd0219d13eb4e4109aa97348cc63ac85d",
+    "runtime/7cce4544d10219b6/icons.mjs": "0ad8f035f233759e11ef55fbc6be96132f592b7c4e879bf25ff3f1f71a2dc6eb",
+    "runtime/7cce4544d10219b6/interaction.mjs": "c0a9fd71286311d82f95d13d3081198f7f2a05cc9bc4d5913589a915d1115584",
+    "runtime/7cce4544d10219b6/minigame-library.mjs": "f64e4b24d921aa934d9ad0a8e3fdd65cdb6d81e35910ef0cc004ca3f1a4b14ce",
+    "runtime/7cce4544d10219b6/minigame-view.mjs": "6242914ae0963e0cda3dce217ed3971da89012388557686267ee630e3a20fd22",
+    "runtime/7cce4544d10219b6/presentation.mjs": "01f19d2a5fbecdd131ec10bff0549d110e65fe3bc89d6d620b64c56a2dac9270",
+    "runtime/7cce4544d10219b6/rules.mjs": "8f812d86b1b1870c493712bf4407773159344f0c6bd6c2e989a400ef7be088b5",
+    "runtime/7cce4544d10219b6/scene-entry.mjs": "02dafe0fbda3841690f4067ba511e0d0f08dab5ce6fdf7e30699ce272345470c",
+    "runtime/7cce4544d10219b6/signals.mjs": "478cee179c0a837455707738000c66cc29fee03ccae8064ef917491b9487bc65",
+    "runtime/7cce4544d10219b6/tactics.mjs": "424eb370a9a3e8903cb5ba372b473d65ea89c743c453dbca0a1a0b4ba9d705d4",
+    "runtime/7cce4544d10219b6/touch-input.mjs": "50376abe95216a86321fde3839f17704e1825b080bfd7dfc7977c527a9d06176",
+    "runtime/7cce4544d10219b6/traversal.mjs": "d54524db1cb86789d8c3a6f3d38868bc198e67765ea3592b8a036edf1e705553",
+    "runtime/7cce4544d10219b6/vehicle.mjs": "337a2e2c848f7cf35c1660fef5cdd070e4d2711437ed1c10cbd2a88052514e17"
   },
   "imageOptimization": {
     "status": "pass",
@@ -143,7 +152,7 @@
         "bytes": 1196674,
         "rgbaExact": true,
         "sourceSHA256": "41ef368bde06af37bc93ece3902b5a01ac6409e83a2043f970ed5a5515762c43",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/bae0693e-8691-4b08-83be-a7c558b684c1.png",
@@ -200,6 +209,24 @@
         "reused": true
       },
       {
+        "source": "assets/211d4cb6-138e-44e0-930a-fa1125ce434a.png",
+        "derived": "assets/211d4cb6-138e-44e0-930a-fa1125ce434a.webp",
+        "originalBytes": 1696505,
+        "bytes": 1133642,
+        "rgbaExact": true,
+        "sourceSHA256": "af6347f4de9b584f851c142ab100a2b992a6919d9c4e41f611fef78bf03a6c7b",
+        "reused": true
+      },
+      {
+        "source": "assets/7f4717b8-2ffd-49aa-9587-c5dde29a0c7d.png",
+        "derived": "assets/7f4717b8-2ffd-49aa-9587-c5dde29a0c7d.webp",
+        "originalBytes": 1584517,
+        "bytes": 1124834,
+        "rgbaExact": true,
+        "sourceSHA256": "e84bc43f5d71e04a5010af6d8853038adfb2c821fbf8b0a5a4e4e719b8f29bed",
+        "reused": true
+      },
+      {
         "source": "assets/fe0d6e22-9ac3-4438-adf2-cabb42918cbb.png",
         "derived": "assets/fe0d6e22-9ac3-4438-adf2-cabb42918cbb.webp",
         "originalBytes": 1221492,
@@ -215,7 +242,7 @@
         "bytes": 882760,
         "rgbaExact": true,
         "sourceSHA256": "71027fdaaaac3e9606c6d0eb94948047808a542720528cb6d1911084783ad761",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/e7b7984b-1fb5-42fe-b872-854e5979cb01.png",
@@ -272,6 +299,24 @@
         "reused": true
       },
       {
+        "source": "assets/97985a48-4db2-426e-9859-e128467b34e3.png",
+        "derived": "assets/97985a48-4db2-426e-9859-e128467b34e3.webp",
+        "originalBytes": 1310602,
+        "bytes": 857238,
+        "rgbaExact": true,
+        "sourceSHA256": "bf31dfe86867e518797b04e3f75ee09b661a6707198886cc3ac800ca44a66a3d",
+        "reused": true
+      },
+      {
+        "source": "assets/50a08f67-bb85-4cde-b310-ee1508f27164.png",
+        "derived": "assets/50a08f67-bb85-4cde-b310-ee1508f27164.webp",
+        "originalBytes": 1269615,
+        "bytes": 855298,
+        "rgbaExact": true,
+        "sourceSHA256": "7f67cd545fcec9610a2261a5420a5f98ef81ab0f554780a05b460a17705380b8",
+        "reused": true
+      },
+      {
         "source": "assets/88264ade-2a5b-4592-9789-c99fb8036f2b.png",
         "derived": "assets/88264ade-2a5b-4592-9789-c99fb8036f2b.webp",
         "originalBytes": 1713151,
@@ -287,7 +332,7 @@
         "bytes": 1166558,
         "rgbaExact": true,
         "sourceSHA256": "08194524d9a713e0fe0b6c0dc004cef03a7f3b335a0c2e52336a5993dbe591c3",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/4d4ab54a-a30d-48c6-9e6a-55a7cead7b1f.png",
@@ -323,7 +368,7 @@
         "bytes": 1368754,
         "rgbaExact": true,
         "sourceSHA256": "d879fff189d407f8c702bfe3d8321ef3991eaea688dadd5f8def58ec94208871",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/5cfc8ff1-bcec-4c34-beef-156a332c59a3.png",
@@ -341,7 +386,7 @@
         "bytes": 934290,
         "rgbaExact": true,
         "sourceSHA256": "aac2393f51282cdbab14a115fc33d6ab009e6b76a8823f901fb0a533e66b43b2",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/0965157b-e538-41be-9189-07cce278bdde.png",
@@ -350,7 +395,7 @@
         "bytes": 1243712,
         "rgbaExact": true,
         "sourceSHA256": "638260d4e405be0824f8ab49c50bac7c355fdb193047f26b0fd63d1ab736407e",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/6948ed8a-66cc-488f-80c4-dfe916c2e568.png",
@@ -359,7 +404,7 @@
         "bytes": 969932,
         "rgbaExact": true,
         "sourceSHA256": "87058ea8f3b744844ca0096d63917936696306e732e55738d4e5f4c63612905c",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/e7be1bd8-adc2-480a-9b3f-73ada9219d46.png",
@@ -377,7 +422,7 @@
         "bytes": 829548,
         "rgbaExact": true,
         "sourceSHA256": "4f6cd41f1e54bf593ea8bf10b85a5f6ca035ccf7f9d4e0985dbe67fa45ac0dbc",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/6183b57b-299e-42d7-bf1a-85c6415cb0be.png",
@@ -395,7 +440,7 @@
         "bytes": 1076886,
         "rgbaExact": true,
         "sourceSHA256": "4b3103d7e42ef8ef2c24ad8fe6ce0f509b9b9995d4b35705fa17866d0b7577bb",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/693cf1da-8671-4a94-bccf-8e88960b5fc8.png",
@@ -404,7 +449,7 @@
         "bytes": 1289882,
         "rgbaExact": true,
         "sourceSHA256": "5f1d50dce5829fb0a6f5dedcdcee326212b4b50294c115bcdd575821dcf3e448",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/bd8a663f-6fcd-4e7f-bb48-77108b7e6532.png",
@@ -413,7 +458,7 @@
         "bytes": 963202,
         "rgbaExact": true,
         "sourceSHA256": "c5c0550aa5ca10c8c8ac1045c1e0738f454e9ce5df0d6c0a2c1b0b997f4dd017",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/eb56b296-e447-4927-9dbf-d84206e0fc04.png",
@@ -431,7 +476,7 @@
         "bytes": 1128216,
         "rgbaExact": true,
         "sourceSHA256": "14d93ffa6bf5af370d0848393218ce72ccd89e4f420189556812e66366705295",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/f3adcd70-ce57-4ed8-a5e2-f4002c04f5ea.png",
@@ -458,7 +503,7 @@
         "bytes": 1178682,
         "rgbaExact": true,
         "sourceSHA256": "92c829b59f9c178384616dd13406390a75435d3ae33b50631a2dda58554440fa",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/d2f6c9b4-97fa-49cd-bc54-bdef016f5503.png",
@@ -485,7 +530,7 @@
         "bytes": 658886,
         "rgbaExact": true,
         "sourceSHA256": "33708daeaa8973afd1a890874e991cf8be3d1384942f6a546378163e7362eb93",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/d257aef8-ec7a-4c42-b857-b01b5b83b409.png",
@@ -512,16 +557,16 @@
         "bytes": 1024768,
         "rgbaExact": true,
         "sourceSHA256": "863d635af495a9fd0ce257be792dfcb7ae3301846230880de6e0aa2a85d04499",
-        "reused": false
+        "reused": true
       },
       {
-        "source": "assets/6703a701-7936-4cc2-bd32-6a701864510e.png",
-        "derived": "assets/6703a701-7936-4cc2-bd32-6a701864510e.webp",
-        "originalBytes": 1398700,
-        "bytes": 939900,
+        "source": "assets/dc5ab414-ef03-4a12-880f-7987100715a0.png",
+        "derived": "assets/dc5ab414-ef03-4a12-880f-7987100715a0.webp",
+        "originalBytes": 1670612,
+        "bytes": 1113836,
         "rgbaExact": true,
-        "sourceSHA256": "8deb7458ea834961ef1cef8e82c1e5cc22f66be9c0ba01fc737375d3ce91587e",
-        "reused": false
+        "sourceSHA256": "71e8902978db26e18b858cd82acc34c0712708b9f2d8b62f93dcca3f0c43cf73",
+        "reused": true
       },
       {
         "source": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.png",
@@ -530,7 +575,7 @@
         "bytes": 2179724,
         "rgbaExact": true,
         "sourceSHA256": "a3d7b86578c8487dc131eff98e3de3c71eb8bd3375bc7c7ac81b5f85bcf32eb1",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.png",
@@ -539,7 +584,7 @@
         "bytes": 1440254,
         "rgbaExact": true,
         "sourceSHA256": "6795beaf4397af4a07a0fc7bb6949111777ae5d588a9ebc8b1794c8f85f20963",
-        "reused": false
+        "reused": true
       },
       {
         "source": "assets/472bdcc8-1e72-4ce4-8d30-211140f7a430.png",
@@ -695,6 +740,33 @@
         "reused": true
       },
       {
+        "source": "assets/ed2b4401-a809-449d-a1f2-288f8fe9c2c2.png",
+        "derived": "assets/ed2b4401-a809-449d-a1f2-288f8fe9c2c2.webp",
+        "originalBytes": 2574142,
+        "bytes": 1947688,
+        "rgbaExact": true,
+        "sourceSHA256": "a0a5eafb87e05b92c40c94f51e6a1a8ee62b4928803deabf0afe6f0fa4c30869",
+        "reused": true
+      },
+      {
+        "source": "assets/e0a404bc-60e2-42cd-8044-c8abc14e36b0.png",
+        "derived": "assets/e0a404bc-60e2-42cd-8044-c8abc14e36b0.webp",
+        "originalBytes": 3045083,
+        "bytes": 2331326,
+        "rgbaExact": true,
+        "sourceSHA256": "84b711f3156454ce0b3a095b80c3fc0e070d41a4e0abedc60d1ccd119c8a3ffe",
+        "reused": true
+      },
+      {
+        "source": "assets/f5a88cb2-9cbd-4ee4-9a42-846956f59f0a.png",
+        "derived": "assets/f5a88cb2-9cbd-4ee4-9a42-846956f59f0a.webp",
+        "originalBytes": 1273870,
+        "bytes": 855764,
+        "rgbaExact": true,
+        "sourceSHA256": "524fe2d7d77aad975d593652418a86e99bf3d63c8ef5686ae5cf77499a1ad014",
+        "reused": true
+      },
+      {
         "source": "assets/2438d0af-2b9e-49b9-b4df-b816e366fc2b.png",
         "derived": "assets/2438d0af-2b9e-49b9-b4df-b816e366fc2b.webp",
         "originalBytes": 2259180,
@@ -704,8 +776,8 @@
         "reused": true
       }
     ],
-    "savedBytes": 37376443
+    "savedBytes": 41122963
   },
-  "cacheNamespace": "0e782923a0a3e0a1",
-  "configSHA256": "637a29f7fd5a462df11ddfb49763457e3a25eccb81d12c1007addd2f51cf097f"
+  "cacheNamespace": "7cce4544d10219b6",
+  "configSHA256": "3d94e49ac476e36d00f997641230a56a834c572de9e3dd4441aed29bf1de18ad"
 }

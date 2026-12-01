@@ -131,3 +131,6 @@
 @keyframes notice-in{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.notification,.arcade-button,.hero-choice.chosen{animation:none;transition:none}}
 body.reduced-motion .notification{animation:none}
+
+/* A single quiet, spatial action chip. Touch uses the existing fourth action. */
+#context-action{position:absolute;min-height:28px;max-width:160px;padding:5px 11px;border:1px solid #a2e3e877;border-radius:4px;background:#102633e8;color:#d9f9ff;font:700 11px system-ui;letter-spacing:.07em;box-shadow:0 3px 12px #0005;text-shadow:none;animation:none;z-index:5;white-space:nowrap}#interaction-hint{display:none!important}.notification{max-width:260px;padding:8px 13px;font-size:13px;border-width:1px;box-shadow:0 5px 18px #0006}#notice{pointer-events:none}
