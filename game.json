@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "e25f8361-4758-4b8c-85a0-fad69e5b4546",
   "name": "Σήμα Μηδέν — Signal Zero",
-  "revision": 279,
+  "revision": 304,
   "setting": {
     "genre": "space",
     "description": "Ένας παλιός τροχιακός σταθμός χάνει το σήμα διάσωσης. Το ρομπότ ΡΟ-0 διασχίζει την αποβάθρα, το θερμοκήπιο και τον αντιδραστήρα, αντιμετωπίζει δυσλειτουργικούς φύλακες και αγοράζει ανταλλακτικά από αυτόματα συνεργεία. Βιομηχανικό sci-fi με χιούμορ, πορτοκαλί/τιρκουάζ μέταλλο, χωρίς ανθρώπους, δάση ή κάστρα."
@@ -758,6 +758,217 @@
           "center": 0.5,
           "scale": 1,
           "url": "assets/7f4717b8-2ffd-49aa-9587-c5dde29a0c7d.webp"
+        },
+        "waterWalkDown": {
+          "asset": "76b9bb37-b09c-4147-b9f2-b1ea00f77cd4",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/76b9bb37-b09c-4147-b9f2-b1ea00f77cd4.webp"
+        },
+        "waterWalkUp": {
+          "asset": "76b9bb37-b09c-4147-b9f2-b1ea00f77cd4",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/76b9bb37-b09c-4147-b9f2-b1ea00f77cd4.webp"
+        },
+        "loadWalkDown": {
+          "asset": "045a2ee8-b08a-4a41-82f1-6e599d81c941",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/045a2ee8-b08a-4a41-82f1-6e599d81c941.webp"
+        },
+        "loadWalkUp": {
+          "asset": "045a2ee8-b08a-4a41-82f1-6e599d81c941",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/045a2ee8-b08a-4a41-82f1-6e599d81c941.webp"
+        },
+        "loadWalk": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadIdle": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadStart": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadStop": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadLift": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadThrow": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "contactFrame": 2,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadAir": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "contactFrame": 2,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadJump": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
+        },
+        "loadLand": {
+          "asset": "bf5e9773-c90f-488e-8e65-7a248a85983f",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            31
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/bf5e9773-c90f-488e-8e65-7a248a85983f.webp"
         }
       },
       "rules": {
@@ -1428,6 +1639,217 @@
           "scale": 1,
           "flip": true,
           "url": "assets/50a08f67-bb85-4cde-b310-ee1508f27164.webp"
+        },
+        "waterWalkDown": {
+          "asset": "22181479-a375-4d4e-a81d-c6b99d3a287f",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/22181479-a375-4d4e-a81d-c6b99d3a287f.webp"
+        },
+        "waterWalkUp": {
+          "asset": "22181479-a375-4d4e-a81d-c6b99d3a287f",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/22181479-a375-4d4e-a81d-c6b99d3a287f.webp"
+        },
+        "loadWalkDown": {
+          "asset": "67ae03de-364a-4388-a704-b96144547e20",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/67ae03de-364a-4388-a704-b96144547e20.webp"
+        },
+        "loadWalkUp": {
+          "asset": "67ae03de-364a-4388-a704-b96144547e20",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/67ae03de-364a-4388-a704-b96144547e20.webp"
+        },
+        "loadWalk": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadIdle": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadStart": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadStop": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadLift": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadThrow": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "contactFrame": 2,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadAir": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "contactFrame": 2,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadJump": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
+        },
+        "loadLand": {
+          "asset": "fbd41f68-ac16-426b-aa51-f84cb0f61c69",
+          "columns": 4,
+          "rows": 8,
+          "frames": [
+            31
+          ],
+          "groundAnchor": 0.94,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/fbd41f68-ac16-426b-aa51-f84cb0f61c69.webp"
         }
       },
       "rules": {
@@ -2950,6 +3372,45 @@
           "uk": "Тишу порушує людський голос: «Ми біля реактора». Останній шлях відкрито."
         },
         "url": "assets/e01b6145-8511-4f5a-baeb-ef5b25b975b7.webp"
+      },
+      {
+        "id": "b6cf8a51-e007-45cc-a8a7-c0b014798a21",
+        "kind": "weapon",
+        "cost": 10,
+        "set": "",
+        "weaponType": "water",
+        "name": {
+          "el": "Ψεκαστήρας ψυκτικού",
+          "en": "Coolant sprayer",
+          "uk": "Охолоджувальний розпилювач"
+        },
+        "asset": "2dcc46fa-fc60-4a39-a542-597debfe87aa",
+        "iconColumns": 4,
+        "iconRows": 2,
+        "iconFrame": 1,
+        "value": 30,
+        "url": "assets/2dcc46fa-fc60-4a39-a542-597debfe87aa.webp"
+      },
+      {
+        "id": "67cc31ca-53b5-4e82-a15a-04a9622e2c0c",
+        "kind": "weapon",
+        "cost": 10,
+        "set": "",
+        "weaponType": "load",
+        "name": {
+          "el": "Κιβώτιο φορτίου",
+          "en": "Cargo box",
+          "uk": "Вантажний ящик"
+        },
+        "asset": "a99879e0-8318-482a-9e11-927c7ae8d6a2",
+        "iconColumns": 2,
+        "iconRows": 2,
+        "iconFrame": 0,
+        "value": 1,
+        "mass": 1,
+        "width": 50,
+        "loadHp": 40,
+        "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp"
       }
     ],
     "levels": [
@@ -3079,7 +3540,7 @@
           },
           {
             "id": "19f52312-db83-4c77-94c4-ff078baf24c9",
-            "x": 3700,
+            "x": 3750,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -3095,11 +3556,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3940,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3810,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "bdc4a590-cf45-4c4c-a1fd-ff1a3c210ecc",
@@ -3110,7 +3571,7 @@
           },
           {
             "id": "aec6058c-8b29-49d8-9a9a-6109f41c2e0d",
-            "x": 4300,
+            "x": 4470,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -3126,11 +3587,11 @@
             },
             "entry": {
               "kind": "cover",
-              "x": 4490,
+              "x": 4660,
               "y": 385,
               "width": 160,
               "anchor": 0.78,
-              "exitX": 4360,
+              "exitX": 4530,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "ee07f267-9ca4-4fd4-8adc-e585ca371d4e",
@@ -3141,7 +3602,7 @@
           },
           {
             "id": "c815ab04-33eb-4e0f-b2a6-10480cc99c74",
-            "x": 5000,
+            "x": 5170,
             "waves": [
               "6de3be62-ff98-447c-bdd0-f6f45bf73a79"
             ],
@@ -3157,11 +3618,11 @@
             },
             "entry": {
               "kind": "side",
-              "x": 5190,
+              "x": 5360,
               "y": 355,
               "width": 260,
               "anchor": 0.78,
-              "exitX": 5060,
+              "exitX": 5230,
               "exitY": 440,
               "cueSeconds": 0.55,
               "backing": null,
@@ -3213,6 +3674,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -3239,6 +3704,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3262,6 +3737,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "weapon",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3287,6 +3772,16 @@
             "pickupKind": "energy",
             "drop": "energy",
             "collectible": "51cb027a-85d9-4ea3-aa35-af37cef4e756",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3310,6 +3805,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3334,6 +3839,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3357,6 +3872,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3379,6 +3904,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -3400,6 +3935,16 @@
             "atlasRows": 2,
             "atlasFrame": 1,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -3411,8 +3956,8 @@
           {
             "id": "bdc4a590-cf45-4c4c-a1fd-ff1a3c210ecc",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3940,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -3421,6 +3966,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -3432,7 +3987,7 @@
           {
             "id": "ee07f267-9ca4-4fd4-8adc-e585ca371d4e",
             "kind": "landmark",
-            "x": 4490,
+            "x": 4660,
             "y": 385,
             "width": 160,
             "material": "metal",
@@ -3442,6 +3997,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -3454,7 +4019,7 @@
             "id": "abaa7601-2186-4e5a-9fb6-fa4c44314d4e",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -3470,6 +4035,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -3517,6 +4092,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -3914,6 +4492,154 @@
           "wallUrl": "assets/c657ad52-8d71-4b9c-9c12-c9a9e467257d.webp",
           "obstacleUrl": "assets/7cfabed6-c3f8-4e39-b58e-01cb142019d8.webp"
         },
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "4032d2f2-2fbe-4b7e-9cc9-f0e04e7f50e1-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Φτάσε στο σκάφος μεταφοράς.",
+                "en": "Reach the transport skiff.",
+                "uk": "Дістанься транспортного скіфа."
+              }
+            },
+            {
+              "id": "4032d2f2-2fbe-4b7e-9cc9-f0e04e7f50e1-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Παράκαμψη φορτοεκφορτωτή",
+                "en": "Loader override",
+                "uk": "Обхід навантажувача"
+              }
+            },
+            {
+              "id": "4032d2f2-2fbe-4b7e-9cc9-f0e04e7f50e1-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "4032d2f2-2fbe-4b7e-9cc9-f0e04e7f50e1",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "595bea0c-9eda-4ca2-a0ed-9e0ab00145a3-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "595bea0c-9eda-4ca2-a0ed-9e0ab00145a3-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Έλεγχος αεροφράκτη",
+                "en": "Airlock security",
+                "uk": "Охорона шлюзу"
+              }
+            },
+            {
+              "id": "595bea0c-9eda-4ca2-a0ed-9e0ab00145a3-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "595bea0c-9eda-4ca2-a0ed-9e0ab00145a3",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "19f52312-db83-4c77-94c4-ff078baf24c9-approach",
+              "at": 3270,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "19f52312-db83-4c77-94c4-ff078baf24c9-threat",
+              "at": 3390,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Απόβαση γερανού",
+                "en": "Crane deployment",
+                "uk": "Висадка з крана"
+              }
+            },
+            {
+              "id": "19f52312-db83-4c77-94c4-ff078baf24c9-reward",
+              "at": 3830,
+              "kind": "breather",
+              "waitFor": "19f52312-db83-4c77-94c4-ff078baf24c9",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "aec6058c-8b29-49d8-9a9a-6109f41c2e0d-approach",
+              "at": 3990,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "aec6058c-8b29-49d8-9a9a-6109f41c2e0d-threat",
+              "at": 4110,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ενέδρα στα φορτία",
+                "en": "Cargo ambush",
+                "uk": "Засідка у вантажах"
+              }
+            },
+            {
+              "id": "aec6058c-8b29-49d8-9a9a-6109f41c2e0d-reward",
+              "at": 4550,
+              "kind": "breather",
+              "waitFor": "aec6058c-8b29-49d8-9a9a-6109f41c2e0d",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "c815ab04-33eb-4e0f-b2a6-10480cc99c74-approach",
+              "at": 4690,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "c815ab04-33eb-4e0f-b2a6-10480cc99c74-threat",
+              "at": 4810,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Επόπτης κλείνει την αποβάθρα",
+                "en": "The Overseer seals the dock",
+                "uk": "Наглядач закриває док"
+              }
+            },
+            {
+              "id": "c815ab04-33eb-4e0f-b2a6-10480cc99c74-reward",
+              "at": 5250,
+              "kind": "breather",
+              "waitFor": "c815ab04-33eb-4e0f-b2a6-10480cc99c74",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "entryUrl": null,
         "groundRows": 1
       },
@@ -4043,7 +4769,7 @@
           },
           {
             "id": "3174d510-6d06-468a-9df5-c514713371aa",
-            "x": 3700,
+            "x": 3590,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -4059,11 +4785,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3780,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3650,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "c875bc0a-ebca-4c9d-9fb0-5cb486d29f53",
@@ -4177,6 +4903,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -4203,6 +4933,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4226,6 +4966,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "weapon",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4251,6 +5001,16 @@
             "pickupKind": "energy",
             "drop": "energy",
             "collectible": "72af67f9-9c60-445d-b5ed-a6555c2a827e",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4274,6 +5034,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4298,6 +5068,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4321,6 +5101,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4343,6 +5133,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -4364,6 +5164,16 @@
             "atlasRows": 2,
             "atlasFrame": 6,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -4375,8 +5185,8 @@
           {
             "id": "c875bc0a-ebca-4c9d-9fb0-5cb486d29f53",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3780,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -4385,6 +5195,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -4406,6 +5226,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -4418,7 +5248,7 @@
             "id": "b718d461-a79f-4d2d-8a0b-ba332675b94f",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -4434,6 +5264,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -4481,6 +5321,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -4853,6 +5696,154 @@
             "color": "#a3e1e8"
           }
         ],
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "06b4e231-7f56-466a-9f74-e983e7805a62-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Άνοιξε τη δίοδο προς τις δεξαμενές.",
+                "en": "Open the passage to the tanks.",
+                "uk": "Відкрий прохід до резервуарів."
+              }
+            },
+            {
+              "id": "06b4e231-7f56-466a-9f74-e983e7805a62-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Έλεγχος ανεμιστήρων",
+                "en": "Fan inspection",
+                "uk": "Перевірка вентиляторів"
+              }
+            },
+            {
+              "id": "06b4e231-7f56-466a-9f74-e983e7805a62-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "06b4e231-7f56-466a-9f74-e983e7805a62",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "8921c8c6-b5f0-4ea4-a1e2-5ce883cad33a-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "8921c8c6-b5f0-4ea4-a1e2-5ce883cad33a-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Φρουρά καλλιεργειών",
+                "en": "Crop security",
+                "uk": "Охорона рослин"
+              }
+            },
+            {
+              "id": "8921c8c6-b5f0-4ea4-a1e2-5ce883cad33a-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "8921c8c6-b5f0-4ea4-a1e2-5ce883cad33a",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "3174d510-6d06-468a-9df5-c514713371aa-approach",
+              "at": 3110,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "3174d510-6d06-468a-9df5-c514713371aa-threat",
+              "at": 3230,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Κάθοδος από το δίκτυο",
+                "en": "Network descent",
+                "uk": "Спуск із мережі"
+              }
+            },
+            {
+              "id": "3174d510-6d06-468a-9df5-c514713371aa-reward",
+              "at": 3670,
+              "kind": "breather",
+              "waitFor": "3174d510-6d06-468a-9df5-c514713371aa",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "fbd03a89-a4fd-4915-8bc1-d2c097d759b0-approach",
+              "at": 3820,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "fbd03a89-a4fd-4915-8bc1-d2c097d759b0-threat",
+              "at": 3940,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Περίπολος λιπασμάτων",
+                "en": "Nutrient patrol",
+                "uk": "Патруль добрив"
+              }
+            },
+            {
+              "id": "fbd03a89-a4fd-4915-8bc1-d2c097d759b0-reward",
+              "at": 4380,
+              "kind": "breather",
+              "waitFor": "fbd03a89-a4fd-4915-8bc1-d2c097d759b0",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "6fb7b9ef-6c0a-4228-90f6-53c3f92aef28-approach",
+              "at": 4520,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "6fb7b9ef-6c0a-4228-90f6-53c3f92aef28-threat",
+              "at": 4640,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Αρχικηπουρός αποκλείει το οξυγόνο",
+                "en": "The Head Gardener blocks oxygen",
+                "uk": "Садівник блокує кисень"
+              }
+            },
+            {
+              "id": "6fb7b9ef-6c0a-4228-90f6-53c3f92aef28-reward",
+              "at": 5080,
+              "kind": "breather",
+              "waitFor": "6fb7b9ef-6c0a-4228-90f6-53c3f92aef28",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
@@ -4985,7 +5976,7 @@
           },
           {
             "id": "2fdcc25e-bc1d-4d1c-8662-c3da895ef637",
-            "x": 3700,
+            "x": 3590,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -5002,11 +5993,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3780,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3650,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "856a3710-05cc-432b-aced-7eaac69f17d2",
@@ -5121,6 +6112,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -5147,6 +6142,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5171,6 +6176,16 @@
             "generatedMaterial": false,
             "drop": "weapon",
             "collectible": "9b74f391-85e2-479e-8d5b-12b63bf116a4",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5195,6 +6210,16 @@
             "generatedMaterial": false,
             "pickupKind": "energy",
             "drop": "energy",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5218,6 +6243,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5242,6 +6277,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5265,6 +6310,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5287,6 +6342,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -5308,6 +6373,16 @@
             "atlasRows": 2,
             "atlasFrame": 5,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -5319,8 +6394,8 @@
           {
             "id": "856a3710-05cc-432b-aced-7eaac69f17d2",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3780,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -5329,6 +6404,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -5350,6 +6435,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -5362,7 +6457,7 @@
             "id": "b86744f2-2fb5-4663-90e9-7463f9e5335c",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -5378,6 +6473,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -5425,6 +6530,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -5849,6 +6957,154 @@
             "color": "#ffc08a"
           }
         ],
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "d6bc182c-eaeb-4ed7-9a7f-7dbb8d9031f8-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Πέρασε τη γραμμή συναρμολόγησης.",
+                "en": "Cross the assembly line.",
+                "uk": "Перетни складальну лінію."
+              }
+            },
+            {
+              "id": "d6bc182c-eaeb-4ed7-9a7f-7dbb8d9031f8-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Σταμάτημα της ταινίας",
+                "en": "Conveyor shutdown",
+                "uk": "Зупинка конвеєра"
+              }
+            },
+            {
+              "id": "d6bc182c-eaeb-4ed7-9a7f-7dbb8d9031f8-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "d6bc182c-eaeb-4ed7-9a7f-7dbb8d9031f8",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "83582652-618e-457e-b17d-7d0de7fd9783-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "83582652-618e-457e-b17d-7d0de7fd9783-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανοίγει ο θάλαμος παραγωγής",
+                "en": "Production bay opening",
+                "uk": "Відкриття виробничого шлюзу"
+              }
+            },
+            {
+              "id": "83582652-618e-457e-b17d-7d0de7fd9783-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "83582652-618e-457e-b17d-7d0de7fd9783",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "2fdcc25e-bc1d-4d1c-8662-c3da895ef637-approach",
+              "at": 3110,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "2fdcc25e-bc1d-4d1c-8662-c3da895ef637-threat",
+              "at": 3230,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανυψωτήρας εξαρτημάτων",
+                "en": "Component hoist",
+                "uk": "Підйомник деталей"
+              }
+            },
+            {
+              "id": "2fdcc25e-bc1d-4d1c-8662-c3da895ef637-reward",
+              "at": 3670,
+              "kind": "breather",
+              "waitFor": "2fdcc25e-bc1d-4d1c-8662-c3da895ef637",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "ebcd4d4a-9f40-41ac-8c05-9a108ccd5eeb-approach",
+              "at": 3820,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "ebcd4d4a-9f40-41ac-8c05-9a108ccd5eeb-threat",
+              "at": 3940,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ενέδρα ανταλλακτικών",
+                "en": "Spare parts ambush",
+                "uk": "Засідка серед запчастин"
+              }
+            },
+            {
+              "id": "ebcd4d4a-9f40-41ac-8c05-9a108ccd5eeb-reward",
+              "at": 4380,
+              "kind": "breather",
+              "waitFor": "ebcd4d4a-9f40-41ac-8c05-9a108ccd5eeb",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "71c86f3b-124d-43a0-a4bc-037f1472af22-approach",
+              "at": 4520,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "71c86f3b-124d-43a0-a4bc-037f1472af22-threat",
+              "at": 4640,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Αρχιμηχανικός υπερασπίζεται τη γραμμή",
+                "en": "The Forgemaster defends the line",
+                "uk": "Майстер захищає лінію"
+              }
+            },
+            {
+              "id": "71c86f3b-124d-43a0-a4bc-037f1472af22-reward",
+              "at": 5080,
+              "kind": "breather",
+              "waitFor": "71c86f3b-124d-43a0-a4bc-037f1472af22",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
@@ -5981,7 +7237,7 @@
           },
           {
             "id": "899eb5c4-80fe-4788-aa4c-a6e4963bf1c8",
-            "x": 3700,
+            "x": 3590,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -5998,11 +7254,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3780,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3650,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "f0444780-6209-4964-b17e-e7f3b1ff3d12",
@@ -6117,6 +7373,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -6143,6 +7403,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6167,6 +7437,16 @@
             "generatedMaterial": false,
             "drop": "weapon",
             "collectible": "25cdce17-6ff3-4080-a390-6b13d4effffb",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6191,6 +7471,16 @@
             "generatedMaterial": false,
             "pickupKind": "energy",
             "drop": "energy",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6214,6 +7504,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6238,6 +7538,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6261,6 +7571,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6283,6 +7603,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -6304,6 +7634,16 @@
             "atlasRows": 2,
             "atlasFrame": 4,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -6315,8 +7655,8 @@
           {
             "id": "f0444780-6209-4964-b17e-e7f3b1ff3d12",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3780,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -6325,6 +7665,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -6346,6 +7696,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -6358,7 +7718,7 @@
             "id": "f159d12d-941e-4008-bd03-3c7d52fe67b4",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -6374,6 +7734,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -6421,6 +7791,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -6845,6 +8218,154 @@
             "color": "#a3e1e8"
           }
         ],
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "a21f8ebe-b865-4567-b0ed-735cfc86b62a-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Ακολούθησε τα φώτα ως την κεραία.",
+                "en": "Follow the lights to the antenna.",
+                "uk": "Йди за вогнями до антени."
+              }
+            },
+            {
+              "id": "a21f8ebe-b865-4567-b0ed-735cfc86b62a-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Επισκευαστής σε συναγερμό",
+                "en": "Repair alarm",
+                "uk": "Тривога ремонтника"
+              }
+            },
+            {
+              "id": "a21f8ebe-b865-4567-b0ed-735cfc86b62a-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "a21f8ebe-b865-4567-b0ed-735cfc86b62a",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "cfd73c6c-3a2c-40c2-bc77-274f98468405-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "cfd73c6c-3a2c-40c2-bc77-274f98468405-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανοίγει ο αεροφράκτης EVA",
+                "en": "EVA airlock opening",
+                "uk": "Відкриття шлюзу EVA"
+              }
+            },
+            {
+              "id": "cfd73c6c-3a2c-40c2-bc77-274f98468405-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "cfd73c6c-3a2c-40c2-bc77-274f98468405",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "899eb5c4-80fe-4788-aa4c-a6e4963bf1c8-approach",
+              "at": 3110,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "899eb5c4-80fe-4788-aa4c-a6e4963bf1c8-threat",
+              "at": 3230,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Κάθοδος από το βαρούλκο",
+                "en": "Winch descent",
+                "uk": "Спуск із лебідки"
+              }
+            },
+            {
+              "id": "899eb5c4-80fe-4788-aa4c-a6e4963bf1c8-reward",
+              "at": 3670,
+              "kind": "breather",
+              "waitFor": "899eb5c4-80fe-4788-aa4c-a6e4963bf1c8",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "009987ed-fa6b-4899-9504-cecdba2f6cc6-approach",
+              "at": 3820,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "009987ed-fa6b-4899-9504-cecdba2f6cc6-threat",
+              "at": 3940,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Περίπολος μαγνητικών φορτίων",
+                "en": "Magnetic cargo patrol",
+                "uk": "Патруль магнітних вантажів"
+              }
+            },
+            {
+              "id": "009987ed-fa6b-4899-9504-cecdba2f6cc6-reward",
+              "at": 4380,
+              "kind": "breather",
+              "waitFor": "009987ed-fa6b-4899-9504-cecdba2f6cc6",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "61e1c3c1-9fc5-4b1d-81a7-de27d9591eed-approach",
+              "at": 4520,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "61e1c3c1-9fc5-4b1d-81a7-de27d9591eed-threat",
+              "at": 4640,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Μαγνήταρχος κρατά τη γέφυρα",
+                "en": "Magnetar holds the bridge",
+                "uk": "Магнетар тримає міст"
+              }
+            },
+            {
+              "id": "61e1c3c1-9fc5-4b1d-81a7-de27d9591eed-reward",
+              "at": 5080,
+              "kind": "breather",
+              "waitFor": "61e1c3c1-9fc5-4b1d-81a7-de27d9591eed",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
@@ -6977,7 +8498,7 @@
           },
           {
             "id": "e77f56cd-4404-4079-a4ad-80e136d37cb5",
-            "x": 3700,
+            "x": 3590,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -6994,11 +8515,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3780,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3650,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "2d7ddb72-9538-41e2-b56e-c9b313614b4d",
@@ -7113,6 +8634,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -7139,6 +8664,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7163,6 +8698,16 @@
             "generatedMaterial": false,
             "drop": "weapon",
             "collectible": "fa6ddfc3-100e-4062-8fb7-0604d0c1ccad",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7187,6 +8732,16 @@
             "generatedMaterial": false,
             "pickupKind": "energy",
             "drop": "energy",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7210,6 +8765,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7234,6 +8799,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7257,6 +8832,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7279,6 +8864,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -7300,6 +8895,16 @@
             "atlasRows": 2,
             "atlasFrame": 3,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -7311,8 +8916,8 @@
           {
             "id": "2d7ddb72-9538-41e2-b56e-c9b313614b4d",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3780,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -7321,6 +8926,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -7342,6 +8957,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -7354,7 +8979,7 @@
             "id": "977ac609-701f-4eb9-b024-bbd28f941136",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -7370,6 +8995,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -7417,6 +9052,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -7841,6 +9479,154 @@
             "color": "#bd9dff"
           }
         ],
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "74d0adfc-cc54-48a0-b3bd-56dbfae29945-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Εντόπισε την πηγή του ψεύτικου σήματος.",
+                "en": "Find the source of the false signal.",
+                "uk": "Знайди джерело хибного сигналу."
+              }
+            },
+            {
+              "id": "74d0adfc-cc54-48a0-b3bd-56dbfae29945-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο αρχειονόμος διακόπτει την εργασία",
+                "en": "Archivist interrupted",
+                "uk": "Архіваріуса перервано"
+              }
+            },
+            {
+              "id": "74d0adfc-cc54-48a0-b3bd-56dbfae29945-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "74d0adfc-cc54-48a0-b3bd-56dbfae29945",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "45387cc3-1008-408a-abee-a46c0cf8206b-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "45387cc3-1008-408a-abee-a46c0cf8206b-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανοίγει η θύρα συντήρησης",
+                "en": "Service bay opening",
+                "uk": "Відкриття сервісних дверей"
+              }
+            },
+            {
+              "id": "45387cc3-1008-408a-abee-a46c0cf8206b-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "45387cc3-1008-408a-abee-a46c0cf8206b",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "e77f56cd-4404-4079-a4ad-80e136d37cb5-approach",
+              "at": 3110,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "e77f56cd-4404-4079-a4ad-80e136d37cb5-threat",
+              "at": 3230,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ενίσχυση από τη γέφυρα καλωδίων",
+                "en": "Cable bridge reinforcement",
+                "uk": "Підкріплення з кабельного мосту"
+              }
+            },
+            {
+              "id": "e77f56cd-4404-4079-a4ad-80e136d37cb5-reward",
+              "at": 3670,
+              "kind": "breather",
+              "waitFor": "e77f56cd-4404-4079-a4ad-80e136d37cb5",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "22a02dd3-6152-4e80-bd49-d8b6e2c5c44b-approach",
+              "at": 3820,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "22a02dd3-6152-4e80-bd49-d8b6e2c5c44b-threat",
+              "at": 3940,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ενέδρα στους δίσκους",
+                "en": "Disk rack ambush",
+                "uk": "Засідка серед дисків"
+              }
+            },
+            {
+              "id": "22a02dd3-6152-4e80-bd49-d8b6e2c5c44b-reward",
+              "at": 4380,
+              "kind": "breather",
+              "waitFor": "22a02dd3-6152-4e80-bd49-d8b6e2c5c44b",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "f5f0f35c-0c55-4d5a-840a-f449ad83cc33-approach",
+              "at": 4520,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "f5f0f35c-0c55-4d5a-840a-f449ad83cc33-threat",
+              "at": 4640,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Μηδενικός Ψάλτης κρύβει το σήμα",
+                "en": "Null Cantor hides the signal",
+                "uk": "Співець приховує сигнал"
+              }
+            },
+            {
+              "id": "f5f0f35c-0c55-4d5a-840a-f449ad83cc33-reward",
+              "at": 5080,
+              "kind": "breather",
+              "waitFor": "f5f0f35c-0c55-4d5a-840a-f449ad83cc33",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
@@ -7989,7 +9775,9 @@
               "1fd1fc0e-592d-4f5f-9ff0-2e185cb1d523",
               "640f8cc2-c8d7-49a5-b706-18634933f520",
               "c3848b6a-9d8a-4cec-b3db-db27f38d6669",
-              "20232a5e-d215-454e-98d6-113aa62c78bf"
+              "20232a5e-d215-454e-98d6-113aa62c78bf",
+              "b6cf8a51-e007-45cc-a8a7-c0b014798a21",
+              "67cc31ca-53b5-4e82-a15a-04a9622e2c0c"
             ],
             "asset": "48e72755-0375-4755-8f80-fb1d94f375ea",
             "anchor": 0.96,
@@ -7997,6 +9785,9 @@
             "interactionRadius": 120,
             "interactionDepth": 70,
             "y": 425,
+            "placement": {
+              "surface": "deck-0"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -8023,6 +9814,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8046,6 +9847,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "weapon",
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8075,6 +9886,16 @@
               "x": 0,
               "y": -55,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -8106,6 +9927,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-1"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8129,6 +9960,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "deck-1"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8158,6 +9999,16 @@
               "x": 0,
               "y": -55,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "deck-1"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -8189,6 +10040,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8212,6 +10073,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "heal",
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8241,6 +10112,16 @@
               "x": 0,
               "y": -55,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -8272,6 +10153,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8295,6 +10186,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "heal",
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8422,6 +10323,124 @@
               "s": 5000,
               "x": 4200,
               "y": 1225
+            }
+          ]
+        },
+        "surfaces": [
+          {
+            "id": "deck-0",
+            "from": 0,
+            "to": 1800,
+            "far": 375,
+            "near": 505,
+            "vertical": false,
+            "transport": false
+          },
+          {
+            "id": "deck-1",
+            "from": 1800,
+            "to": 2600,
+            "far": 375,
+            "near": 505,
+            "vertical": true,
+            "transport": false
+          },
+          {
+            "id": "deck-2",
+            "from": 2600,
+            "to": 5000,
+            "far": 375,
+            "near": 505,
+            "vertical": false,
+            "transport": false
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "82ff74de-39b1-4cec-a302-46b18f19f643-approach",
+              "at": 320,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Κατέβα στον αγωγό επιστροφής.",
+                "en": "Descend to the return conduit.",
+                "uk": "Спустися до зворотного каналу."
+              }
+            },
+            {
+              "id": "82ff74de-39b1-4cec-a302-46b18f19f643-threat",
+              "at": 440,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Γέφυρα ψύξης",
+                "en": "Coolant bridge",
+                "uk": "Міст охолодження"
+              }
+            },
+            {
+              "id": "82ff74de-39b1-4cec-a302-46b18f19f643-reward",
+              "at": 880,
+              "kind": "breather",
+              "waitFor": "82ff74de-39b1-4cec-a302-46b18f19f643",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "ea47f9a7-58a7-49dd-aef4-516f582e1059-approach",
+              "at": 2720,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "ea47f9a7-58a7-49dd-aef4-516f582e1059-threat",
+              "at": 2840,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Φρουροί χαμηλής στοάς",
+                "en": "Lower gallery guards",
+                "uk": "Охорона нижньої галереї"
+              }
+            },
+            {
+              "id": "ea47f9a7-58a7-49dd-aef4-516f582e1059-reward",
+              "at": 3280,
+              "kind": "breather",
+              "waitFor": "ea47f9a7-58a7-49dd-aef4-516f582e1059",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "21873faf-cac9-421a-94ae-5b5271d246e0-approach",
+              "at": 3770,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "21873faf-cac9-421a-94ae-5b5271d246e0-threat",
+              "at": 3890,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Σαμποτέρ δεξαμενής",
+                "en": "Cistern saboteur",
+                "uk": "Диверсант резервуара"
+              }
+            },
+            {
+              "id": "21873faf-cac9-421a-94ae-5b5271d246e0-reward",
+              "at": 4330,
+              "kind": "breather",
+              "waitFor": "21873faf-cac9-421a-94ae-5b5271d246e0",
+              "duration": 3.2,
+              "energy": 5
             }
           ]
         },
@@ -8572,7 +10591,9 @@
               "1fd1fc0e-592d-4f5f-9ff0-2e185cb1d523",
               "640f8cc2-c8d7-49a5-b706-18634933f520",
               "c3848b6a-9d8a-4cec-b3db-db27f38d6669",
-              "20232a5e-d215-454e-98d6-113aa62c78bf"
+              "20232a5e-d215-454e-98d6-113aa62c78bf",
+              "b6cf8a51-e007-45cc-a8a7-c0b014798a21",
+              "67cc31ca-53b5-4e82-a15a-04a9622e2c0c"
             ],
             "asset": "48e72755-0375-4755-8f80-fb1d94f375ea",
             "anchor": 0.96,
@@ -8580,6 +10601,9 @@
             "interactionRadius": 120,
             "interactionDepth": 70,
             "y": 425,
+            "placement": {
+              "surface": "deck-0"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -8606,6 +10630,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8629,6 +10663,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "weapon",
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8658,6 +10702,16 @@
               "x": 0,
               "y": -55,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "deck-0"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -8689,6 +10743,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8712,6 +10776,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8741,6 +10815,16 @@
               "x": 0,
               "y": -55,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
@@ -8772,6 +10856,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8795,6 +10889,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "heal",
+            "placement": {
+              "surface": "deck-2"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 22.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -8938,6 +11042,124 @@
             "url": "assets/f5a88cb2-9cbd-4ee4-9a42-846956f59f0a.webp"
           }
         },
+        "surfaces": [
+          {
+            "id": "deck-0",
+            "from": 0,
+            "to": 1700,
+            "far": 375,
+            "near": 505,
+            "vertical": false,
+            "transport": false
+          },
+          {
+            "id": "deck-1",
+            "from": 1700,
+            "to": 2400,
+            "far": 375,
+            "near": 505,
+            "vertical": true,
+            "transport": true
+          },
+          {
+            "id": "deck-2",
+            "from": 2400,
+            "to": 4700,
+            "far": 375,
+            "near": 505,
+            "vertical": false,
+            "transport": false
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "b0eec04d-4aba-49a1-8a35-38e9c530ce45-approach",
+              "at": 320,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Ανέβα στον επάνω όροφο του αντιδραστήρα.",
+                "en": "Ride to the upper reactor deck.",
+                "uk": "Піднімися на верхню палубу реактора."
+              }
+            },
+            {
+              "id": "b0eec04d-4aba-49a1-8a35-38e9c530ce45-threat",
+              "at": 440,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Φρουροί αποβάθρας",
+                "en": "Landing guards",
+                "uk": "Охорона майданчика"
+              }
+            },
+            {
+              "id": "b0eec04d-4aba-49a1-8a35-38e9c530ce45-reward",
+              "at": 880,
+              "kind": "breather",
+              "waitFor": "b0eec04d-4aba-49a1-8a35-38e9c530ce45",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "e9bae821-ebc1-4b88-af73-335e19e24807-approach",
+              "at": 2770,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "e9bae821-ebc1-4b88-af73-335e19e24807-threat",
+              "at": 2890,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Άνω μηχανοστάσιο",
+                "en": "Upper machinery",
+                "uk": "Верхнє машинне відділення"
+              }
+            },
+            {
+              "id": "e9bae821-ebc1-4b88-af73-335e19e24807-reward",
+              "at": 3330,
+              "kind": "breather",
+              "waitFor": "e9bae821-ebc1-4b88-af73-335e19e24807",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "fea111da-dbb6-4687-bd01-31a97778f3c2-approach",
+              "at": 3620,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "fea111da-dbb6-4687-bd01-31a97778f3c2-threat",
+              "at": 3740,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ασφάλεια ανελκυστήρα",
+                "en": "Lift security",
+                "uk": "Охорона ліфта"
+              }
+            },
+            {
+              "id": "fea111da-dbb6-4687-bd01-31a97778f3c2-reward",
+              "at": 4180,
+              "kind": "breather",
+              "waitFor": "fea111da-dbb6-4687-bd01-31a97778f3c2",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "entryUrl": null,
         "groundRows": 1
       },
@@ -9067,7 +11289,7 @@
           },
           {
             "id": "dde21dba-7e13-4020-9154-3be6b85b9104",
-            "x": 3700,
+            "x": 3590,
             "waves": [
               "ebf528bf-07f2-41af-abdb-e683ba26ea3a"
             ],
@@ -9083,11 +11305,11 @@
             },
             "entry": {
               "kind": "rope",
-              "x": 3890,
+              "x": 3780,
               "y": 355,
               "width": 230,
               "anchor": 0.78,
-              "exitX": 3760,
+              "exitX": 3650,
               "exitY": 440,
               "cueSeconds": 0.55,
               "supportProp": "a1c63d62-5a0b-475c-9129-c3002d2ac3b5",
@@ -9201,6 +11423,10 @@
             "width": 160,
             "interactionRadius": 120,
             "interactionDepth": 70,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
             "url": "assets/48e72755-0375-4755-8f80-fb1d94f375ea.webp"
           }
         ],
@@ -9227,6 +11453,16 @@
               "y": -55,
               "groundPool": true
             },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 36,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9250,6 +11486,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "weapon",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 31.5,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9275,6 +11521,16 @@
             "pickupKind": "energy",
             "drop": "energy",
             "collectible": "6dc1c8f0-8e1c-4176-bc47-de3da44503ee",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 20.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9298,6 +11554,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9322,6 +11588,16 @@
             "generatedMaterial": false,
             "explosive": true,
             "drop": "heal",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 24.75,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9345,6 +11621,16 @@
             "anchor": 0.97,
             "generatedMaterial": false,
             "drop": "life",
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 29.25,
+                "depth": 14,
+                "solid": true
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9367,6 +11653,16 @@
             "atlasFrame": 0,
             "anchor": 0.97,
             "generatedMaterial": false,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 67.5,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a99879e0-8318-482a-9e11-927c7ae8d6a2.webp",
             "registration": {
               "columns": 2,
@@ -9388,6 +11684,16 @@
             "atlasRows": 2,
             "atlasFrame": 7,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 63,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -9399,8 +11705,8 @@
           {
             "id": "a1c63d62-5a0b-475c-9129-c3002d2ac3b5",
             "kind": "landmark",
-            "x": 3890,
-            "y": 370,
+            "x": 3780,
+            "y": 375,
             "width": 230,
             "material": "metal",
             "hp": 30,
@@ -9409,6 +11715,16 @@
             "atlasRows": 2,
             "atlasFrame": 0,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -9430,6 +11746,16 @@
             "atlasRows": 2,
             "atlasFrame": 2,
             "anchor": 0.97,
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
+            },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
               "columns": 4,
@@ -9442,7 +11768,7 @@
             "id": "ef2746ad-d81b-47cf-a02b-aeed27421f6e",
             "kind": "landmark",
             "x": 2880,
-            "y": 365,
+            "y": 375,
             "width": 210,
             "material": "metal",
             "hp": 30,
@@ -9458,6 +11784,16 @@
               "x": 0,
               "y": -70,
               "groundPool": true
+            },
+            "placement": {
+              "surface": "ground"
+            },
+            "geometry": {
+              "footprint": {
+                "width": 70,
+                "depth": 8,
+                "solid": false
+              }
             },
             "url": "assets/a28eb306-f48a-43df-a6fe-55761cdacdb9.webp",
             "registration": {
@@ -9505,6 +11841,9 @@
               "el": "Η πρώτη βλάβη αντιμετωπίστηκε. Ο τομέας δεν είναι ακόμη ασφαλής· πρόσεχε τις ενισχύσεις.",
               "en": "The first fault is contained. This sector is still unsafe; watch for reinforcements.",
               "uk": "Першу несправність усунуто. Сектор ще небезпечний — стережися підкріплень."
+            },
+            "placement": {
+              "surface": "ground"
             },
             "url": "assets/876ff30e-5b77-4b29-a53c-51e1da50df46.webp",
             "registration": {
@@ -9877,6 +12216,154 @@
             "color": "#a3e1e8"
           }
         ],
+        "surfaces": [
+          {
+            "id": "ground",
+            "from": 0,
+            "to": 5600,
+            "far": 375,
+            "near": 505
+          }
+        ],
+        "authoring": {
+          "snap": true,
+          "strict": true
+        },
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "e7209845-dc0d-4206-b82b-ecdf45a2db76-approach",
+              "at": 120,
+              "kind": "approach",
+              "duration": 2.4,
+              "text": {
+                "el": "Σώσε το πλήρωμα και σταμάτα τον Πυρήνα.",
+                "en": "Save the crew and stop the Core.",
+                "uk": "Врятуй екіпаж і зупини Ядро."
+              }
+            },
+            {
+              "id": "e7209845-dc0d-4206-b82b-ecdf45a2db76-threat",
+              "at": 240,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Συναγερμός στο κύκλωμα ψύξης",
+                "en": "Coolant circuit alarm",
+                "uk": "Тривога охолодження"
+              }
+            },
+            {
+              "id": "e7209845-dc0d-4206-b82b-ecdf45a2db76-reward",
+              "at": 680,
+              "kind": "breather",
+              "waitFor": "e7209845-dc0d-4206-b82b-ecdf45a2db76",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "838eda30-b8d7-4192-ba65-c21216cbcc11-approach",
+              "at": 1220,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "838eda30-b8d7-4192-ba65-c21216cbcc11-threat",
+              "at": 1340,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανοίγει η θύρα πίεσης",
+                "en": "Pressure door opening",
+                "uk": "Відкриття напірних дверей"
+              }
+            },
+            {
+              "id": "838eda30-b8d7-4192-ba65-c21216cbcc11-reward",
+              "at": 1780,
+              "kind": "breather",
+              "waitFor": "838eda30-b8d7-4192-ba65-c21216cbcc11",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "dde21dba-7e13-4020-9154-3be6b85b9104-approach",
+              "at": 3110,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "dde21dba-7e13-4020-9154-3be6b85b9104-threat",
+              "at": 3230,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ανάρτηση στον γερανό πυρήνα",
+                "en": "Core crane descent",
+                "uk": "Спуск із крана ядра"
+              }
+            },
+            {
+              "id": "dde21dba-7e13-4020-9154-3be6b85b9104-reward",
+              "at": 3670,
+              "kind": "breather",
+              "waitFor": "dde21dba-7e13-4020-9154-3be6b85b9104",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "a8e54dfa-ccca-45d5-97ae-3e6850525a2c-approach",
+              "at": 3820,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "a8e54dfa-ccca-45d5-97ae-3e6850525a2c-threat",
+              "at": 3940,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Περίπολος εφεδρικών κυψελών",
+                "en": "Reserve cell patrol",
+                "uk": "Патруль запасних елементів"
+              }
+            },
+            {
+              "id": "a8e54dfa-ccca-45d5-97ae-3e6850525a2c-reward",
+              "at": 4380,
+              "kind": "breather",
+              "waitFor": "a8e54dfa-ccca-45d5-97ae-3e6850525a2c",
+              "duration": 3.2,
+              "energy": 5
+            },
+            {
+              "id": "f8cee2fa-ca18-4f07-bb73-49914ff2d418-approach",
+              "at": 4520,
+              "kind": "objective",
+              "duration": 2.4
+            },
+            {
+              "id": "f8cee2fa-ca18-4f07-bb73-49914ff2d418-threat",
+              "at": 4640,
+              "kind": "threat",
+              "duration": 2.8,
+              "text": {
+                "el": "Ο Πυρήνας καλεί την τελευταία φρουρά",
+                "en": "The Core calls its last guard",
+                "uk": "Ядро кличе останню варту"
+              }
+            },
+            {
+              "id": "f8cee2fa-ca18-4f07-bb73-49914ff2d418-reward",
+              "at": 5080,
+              "kind": "breather",
+              "waitFor": "f8cee2fa-ca18-4f07-bb73-49914ff2d418",
+              "duration": 3.2,
+              "energy": 5
+            }
+          ]
+        },
         "vehicle": null,
         "entryUrl": null,
         "groundRows": 1
