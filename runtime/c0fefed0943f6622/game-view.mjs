@@ -1,4 +1,31 @@
-function projectile(ctx,r,shot){const x=shot.x-r.camera,y=shot.y-shot.z;ctx.save();if(shot.kind==='throw'&&drawTool(ctx,r.config.campaign.toolsUrl,cache,0,x,y,38,shot.age*11*shot.face)){ctx.restore();return;}if(shot.kind==='load'){const item=r.config.campaign.items.find(i=>i.id===shot.item),im=cache.get(item?.url);if(im){const cols=item.iconColumns||1,rows=item.iconRows||1,f=item.iconFrame||0,sw=im.naturalWidth/cols,sh=im.naturalHeight/rows,w=shot.width||50;ctx.translate(x,y);ctx.rotate(shot.age*6*shot.face);ctx.drawImage(im,f%cols*sw,Math.floor(f/cols)*sh,sw,sh,-w/2,-w/2,w,w);ctx.restore();return;}}ctx.strokeStyle=shot.kind==='water'?'#90e7ff':'#dec7a1';ctx.lineWidth=shot.kind==='water'?5:8;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x-shot.face*15,y);ctx.lineTo(x,y);ctx.stroke();ctx.restore()}
+function projectile(ctx,r,shot){
+ const x=shot.x-r.camera,y=shot.y-shot.z,thrown=shot.kind==='throw';
+ ctx.save();
+ if(thrown&&drawTool(ctx,r.config.campaign.toolsUrl,cache,0,x,y,38,shot.age*11*shot.face)){
+  ctx.restore();
+  return;
+ }
+ if(thrown||shot.kind==='load'){
+  const item=r.config.campaign.items.find(i=>i.id===shot.item),im=cache.get(item?.url);
+  if(im){
+   const cols=item.iconColumns||1,rows=item.iconRows||1,frame=item.iconFrame||0;
+   const sw=im.naturalWidth/cols,sh=im.naturalHeight/rows,width=thrown?38:(shot.width||50);
+   ctx.translate(x,y);
+   ctx.rotate(thrown?(Math.PI/2+shot.age*11)*shot.face:shot.age*6*shot.face);
+   ctx.drawImage(im,frame%cols*sw,Math.floor(frame/cols)*sh,sw,sh,-width/2,-width/2,width,width);
+   ctx.restore();
+   return;
+  }
+ }
+ ctx.strokeStyle=shot.kind==='water'?'#90e7ff':'#dec7a1';
+ ctx.lineWidth=shot.kind==='water'?5:8;
+ ctx.lineCap='round';
+ ctx.beginPath();
+ ctx.moveTo(x-shot.face*15,y);
+ ctx.lineTo(x,y);
+ ctx.stroke();
+ ctx.restore();
+}
 import {renderRouteWorld,routePoint} from './traversal.mjs';
 import {drawProgress,drawObjective} from './signals.mjs';
 import {drawMiniObjects} from './minigame-view.mjs';
@@ -13,7 +40,7 @@ import {loadCombatArt,drawCombat,drawTool} from './combat-view.mjs';
 export const cache=new Map();let art=null;
 export async function loadImage(url,{signal}={}){if(!url)return null;if(cache.has(url))return cache.get(url);const task=(async()=>{for(let attempt=0;attempt<3;attempt++){if(signal?.aborted)throw new DOMException('Cancelled','AbortError');const im=new Image(),cancel=()=>{im.src='';};signal?.addEventListener('abort',cancel,{once:true});im.src=attempt?url+(url.includes('?')?'&':'?')+'retry='+attempt:url;let timer;try{await Promise.race([im.decode(),new Promise((_,reject)=>timer=setTimeout(()=>{im.src='';reject(new Error('Asset timeout'))},30000))]);if(signal?.aborted)throw new DOMException('Cancelled','AbortError');cache.set(url,im);return im}catch(e){if(signal?.aborted)throw new DOMException('Cancelled','AbortError');if(attempt===2)throw Object.assign(new Error('Asset could not be loaded'),{asset:url,cause:e});await new Promise(r=>setTimeout(r,100*(attempt+1)));}finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel)}}})();return task;}
 export function chapterAssets(config,{phase='chapter',level=0,heroes=config.characters.map(h=>h.id)}={}){
- const urls=new Set([config.campaign.menuUrl,config.campaign.iconUrl]);
+ const urls=new Set([config.campaign.menuUrl,config.campaign.iconUrl,config.campaign.frontend?.loadingUrl]);
  for(const h of config.characters){urls.add(h.url);if(h.idleUrl)urls.add(h.idleUrl);if(phase==='title'||!heroes.includes(h.id))continue;for(const u of [h.heldUrl,h.actionsUrl,...Object.entries(h.animations||{}).filter(([key])=>phase==='all'||(!key.startsWith('load')||config.campaign.items.some(i=>i.weaponType==='load'))&&(!key.startsWith('water')||config.campaign.levels[level]?.minigame?.kind==='water'||config.campaign.items.some(i=>i.weaponType==='water'))).map(([,a])=>a.url)])if(u)urls.add(u);}
  if(phase==='title')return {urls:[...urls].filter(Boolean),types:[]};
  if(config.campaign.toolsUrl)urls.add(config.campaign.toolsUrl);
@@ -53,7 +80,9 @@ function hero(ctx,h,r){if(vehicleOwnsBody(r))return;
  if(!h.lives&&h.down<=0)return;
  const original=r.config.characters.find(c=>c.id===h.id),d=r.config.design,authoredHeld=!!(h.weapon&&d.heroes.heldPoses&&original.heldUrl),c=authoredHeld?{...original,...original.heldRegistration,height:original.height,url:original.heldUrl,idleUrl:null,actionsUrl:null,attackSource:'selected'}:original,l=currentLevel(r),active=h.attack>0,air=h.z>12,pose=heroPose(h,c),im=cache.get(pose.url);if(!im)return;
  const sw=im.naturalWidth/pose.columns,sh=im.naturalHeight/pose.rows,perspective=d.visual.camera==='3/4 side view'?.85+((h.logicalDepth??h.y)-l.scene.floor)/650:1,height=c.height*l.scene.zoom*perspective*(pose.heightScale||1),width=height*sw/sh,x=h.x-r.camera;
- ctx.fillStyle='#07101c88';ctx.beginPath();ctx.ellipse(x,h.y+2,c.height*.22,5,0,0,Math.PI*2);ctx.fill();ctx.save();ctx.translate(x,h.y-h.z);ctx.scale((active?(h.actionFace??h.face):h.face)*(pose.flip?-1:1),1);ctx.imageSmoothingEnabled=c.treatment!=='pixel';
+ ctx.fillStyle='#07101c88';ctx.beginPath();ctx.ellipse(x,h.y+2,c.height*.22,5,0,0,Math.PI*2);ctx.fill();ctx.save();ctx.translate(x,h.y-h.z);
+ const facing=h.travelPose&&pose.state===h.travelPose?1:(active?(h.actionFace??h.face):h.face);
+ ctx.scale(facing*(pose.flip?-1:1),1);ctx.imageSmoothingEnabled=c.treatment!=='pixel';
  const opacity=h.inv&&Math.floor(r.clock*12)%2===0&&!d.accessibility.photosensitivity&&!r.presentationCalm?.65:1;ctx.globalAlpha=opacity;ctx.shadowColor=h.index?'#b99bff':'#73e5f0';ctx.shadowBlur=h.inv?3:0;
  const draw=(image,frame,cols,rows,alpha=1)=>{const a=image.naturalWidth/cols,b=image.naturalHeight/rows,w=height*a/b;ctx.globalAlpha=opacity*alpha;ctx.drawImage(image,frame%cols*a,Math.floor(frame/cols)*b,a,b,-w*pose.center,-height*pose.anchor,w,height)};
  // One anatomical pose per actor per frame. Alpha crossfades create a double body.

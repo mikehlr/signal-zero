@@ -5,9 +5,9 @@ export function surfaces(level){
  if(level.surfaces?.length)return level.surfaces;
  const points=level.route?.enabled===false?null:level.route?.points;
  if(!points)return [{id:'ground',from:0,to:level.length,far:level.scene?.floor+25||375,near:505}];
- return points.slice(1).map((b,i)=>({id:'deck-'+i,from:points[i].s,to:b.s,far:(level.scene?.floor??350)+25,near:505,vertical:b.x===points[i].x,transport:!!level.route.lift&&points[i].s===level.route.lift.at}));
+ return points.slice(1).map((b,i)=>({id:'deck-'+i,from:points[i].s,to:b.s,far:(level.scene?.floor??350)+25,near:505,vertical:b.x===points[i].x,...(level.route.sideDescent&&b.y!==points[i].y?{inclined:true}:{}),transport:!!level.route.lift&&points[i].s===level.route.lift.at}));
 }
-export function surfaceFor(level,x,{arena=false,id}={}){return surfaces(level).filter(s=>!s.transport&&(!arena||!s.vertical)&&(!id||s.id===id)).sort((a,b)=>Math.abs(clamp(x,a.from,a.to)-x)-Math.abs(clamp(x,b.from,b.to)-x))[0];}
+export function surfaceFor(level,x,{arena=false,id}={}){return surfaces(level).filter(s=>!s.transport&&(!arena||!s.vertical&&!s.inclined)&&(!id||s.id===id)).sort((a,b)=>Math.abs(clamp(x,a.from,a.to)-x)-Math.abs(clamp(x,b.from,b.to)-x))[0];}
 export function footprint(o){return {width:o.geometry?.footprint?.width??Math.min(80,(o.width||50)*.5),depth:o.geometry?.footprint?.depth??16,solid:o.geometry?.footprint?.solid===true};}
 export function snapPlacement(level,kind,o,surfaceId){
  const surface=surfaceFor(level,o.x,{id:surfaceId});if(!surface)throw Error('No walkable surface');
@@ -29,13 +29,13 @@ export const MECHANIC_COMPOSITIONS=[
  {id:'skiff',name:'Όχημα',purpose:'Board, drive, fire and disembark',requires:'Flat continuous span, vehicle and boarding artwork',duration:'Authored driving seconds',exit:'Reach end then grounded exit',allows:['horizontal','descent','elevator']},
  {id:'lift',name:'Δύο όροφοι / ασανσέρ',purpose:'Carry the party between connected decks',requires:'Registered platform, clear boarding and docking',duration:'3–30 seconds',exit:'Dock on the destination deck',allows:['elevator']}
 ];
-function safeSpans(l,margin=430){return surfaces(l).filter(s=>!s.transport&&!s.vertical&&s.to-s.from>margin*2+40).map(s=>({from:Math.max(350,s.from+margin),to:Math.min(l.length-200,s.to-margin)}));}
+function safeSpans(l,margin=430){return surfaces(l).filter(s=>!s.transport&&!s.vertical&&!s.inclined&&s.to-s.from>margin*2+40).map(s=>({from:Math.max(350,s.from+margin),to:Math.min(l.length-200,s.to-margin)}));}
 function reserved(l){const lift=l.route?.enabled!==false&&l.route?.lift;return [...(lift?[{from:lift.at-400,to:lift.to+400,kind:'lift'}]:[]),...(l.vehicle?.enabled?[{from:l.vehicle.x-430,to:l.vehicle.exitX+430,kind:'vehicle'}]:[]),...(l.minigame?[{from:l.minigame.x-450,to:l.minigame.x+450,kind:'mini'}]:[])];}
 export function mechanicIssues(l){const out=[],spans=safeSpans(l),mode=l.route?.enabled===false?'horizontal':l.route?.mode||'horizontal';
- const flat=(x,margin=430)=>surfaces(l).some(s=>!s.vertical&&!s.transport&&x>=s.from+margin&&x<=s.to-margin);
+ const flat=(x,margin=430)=>surfaces(l).some(s=>!s.vertical&&!s.inclined&&!s.transport&&x>=s.from+margin&&x<=s.to-margin);
  for(const e of l.encounters||[])if(!flat(e.x))out.push({code:'arena-surface',entity:e.id,message:'Arena needs a flat span with 430px camera clearance'});
  const a=l.minigame,v=l.vehicle;if(a&&!flat(a.x))out.push({code:'mini-surface',entity:'mini',message:'Mini-game needs a flat span'});
- if(v?.enabled&&(!flat(v.x)||!flat(v.exitX)||!surfaces(l).some(s=>!s.vertical&&!s.transport&&v.x>=s.from+430&&v.exitX<=s.to-430)))out.push({code:'vehicle-surface',entity:'vehicle',message:'Vehicle entry/exit must share one continuous flat span'});
+ if(v?.enabled&&(!flat(v.x)||!flat(v.exitX)||!surfaces(l).some(s=>!s.vertical&&!s.inclined&&!s.transport&&v.x>=s.from+430&&v.exitX<=s.to-430)))out.push({code:'vehicle-surface',entity:'vehicle',message:'Vehicle entry/exit must share one continuous flat span'});
  const blocks=reserved(l);for(const e of l.encounters||[])for(const b of blocks)if(e.x>b.from&&e.x<b.to)out.push({code:'mechanic-overlap',entity:e.id,message:'Arena overlaps '+b.kind});
  if(a&&v?.enabled&&a.x>v.x-500&&a.x<v.exitX+500)out.push({code:'mechanic-overlap',entity:'mini',message:'Mini-game overlaps vehicle boarding / driving / exit'});
  if(l.route?.lift&&l.route.enabled!==false&&mode!=='elevator')out.push({code:'lift-mode',entity:'lift',message:'A lift requires elevator geometry'});
